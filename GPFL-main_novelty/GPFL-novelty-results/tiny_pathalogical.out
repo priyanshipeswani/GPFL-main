@@ -1,0 +1,3567 @@
+nohup: ignoring input
+
+cuda is not available.
+
+
+============= Running time: 0th =============
+Creating server and clients ...
+FedAvgCNN(
+  (conv1): Sequential(
+    (0): Conv2d(3, 32, kernel_size=(5, 5), stride=(1, 1))
+    (1): ReLU(inplace=True)
+    (2): MaxPool2d(kernel_size=(2, 2), stride=(2, 2), padding=0, dilation=1, ceil_mode=False)
+  )
+  (conv2): Sequential(
+    (0): Conv2d(32, 64, kernel_size=(5, 5), stride=(1, 1))
+    (1): ReLU(inplace=True)
+    (2): MaxPool2d(kernel_size=(2, 2), stride=(2, 2), padding=0, dilation=1, ceil_mode=False)
+  )
+  (feature_extractor): Sequential(
+    (0): Sequential(
+      (0): Conv2d(3, 32, kernel_size=(5, 5), stride=(1, 1))
+      (1): ReLU(inplace=True)
+      (2): MaxPool2d(kernel_size=(2, 2), stride=(2, 2), padding=0, dilation=1, ceil_mode=False)
+    )
+    (1): Sequential(
+      (0): Conv2d(32, 64, kernel_size=(5, 5), stride=(1, 1))
+      (1): ReLU(inplace=True)
+      (2): MaxPool2d(kernel_size=(2, 2), stride=(2, 2), padding=0, dilation=1, ceil_mode=False)
+    )
+  )
+  (fc1): Sequential(
+    (0): Linear(in_features=10816, out_features=512, bias=True)
+    (1): ReLU(inplace=True)
+  )
+  (fc): Linear(in_features=512, out_features=100, bias=True)
+)
+
+Join ratio / total clients: 1.0 / 20
+Finished creating server and clients.
+Selected Clients in Round 0: 20
+
+-------------Round 0-------------
+Client 0: Acc: 0.0000, AUC: 0.4615
+Client 1: Acc: 0.0000, AUC: 0.4299
+Client 2: Acc: 0.0000, AUC: 0.4514
+Client 3: Acc: 0.0000, AUC: 0.4476
+Client 4: Acc: 0.0000, AUC: 0.4485
+Client 5: Acc: 0.0000, AUC: 0.4738
+Client 6: Acc: 0.0000, AUC: 0.4261
+Client 7: Acc: 0.0000, AUC: 0.3885
+Client 8: Acc: 0.0000, AUC: 0.4801
+Client 9: Acc: 0.0000, AUC: 0.4783
+Client 10: Acc: 0.0000, AUC: 0.4297
+Client 11: Acc: 0.0000, AUC: 0.4697
+Client 12: Acc: 0.0000, AUC: 0.3808
+Client 13: Acc: 0.0000, AUC: 0.4902
+Client 14: Acc: 0.0000, AUC: 0.4460
+Client 15: Acc: 0.0000, AUC: 0.4252
+Client 16: Acc: 0.0000, AUC: 0.4331
+Client 17: Acc: 0.0000, AUC: 0.4272
+Client 18: Acc: 0.0000, AUC: 0.4805
+Client 19: Acc: 0.0000, AUC: 0.4477
+Client 0: Train loss: 10.3492
+Client 1: Train loss: 10.3245
+Client 2: Train loss: 10.3410
+Client 3: Train loss: 10.3128
+Client 4: Train loss: 10.3473
+Client 5: Train loss: 10.3465
+Client 6: Train loss: 10.3269
+Client 7: Train loss: 10.3365
+Client 8: Train loss: 10.3593
+Client 9: Train loss: 10.3587
+Client 10: Train loss: 10.3212
+Client 11: Train loss: 10.3486
+Client 12: Train loss: 10.3006
+Client 13: Train loss: 10.3512
+Client 14: Train loss: 10.3374
+Client 15: Train loss: 10.3242
+Client 16: Train loss: 10.3205
+Client 17: Train loss: 10.3463
+Client 18: Train loss: 10.3553
+Client 19: Train loss: 10.3629
+Averaged Train Loss: 10.3387
+Averaged Test Accuracy: 0.0000
+Averaged Test AUC: 0.4458
+Std Test Accuracy: 0.0000
+Std Test AUC: 0.0286
+-------------------------------------------------- Round time: 45.18s
+Selected Clients in Round 1: 20
+
+-------------Round 1-------------
+Client 0: Acc: 0.0833, AUC: 0.8445
+Client 1: Acc: 0.0500, AUC: 0.8102
+Client 2: Acc: 0.1333, AUC: 0.8080
+Client 3: Acc: 0.0000, AUC: 0.7724
+Client 4: Acc: 0.0833, AUC: 0.8208
+Client 5: Acc: 0.1000, AUC: 0.8368
+Client 6: Acc: 0.0833, AUC: 0.8192
+Client 7: Acc: 0.1000, AUC: 0.7959
+Client 8: Acc: 0.1167, AUC: 0.8133
+Client 9: Acc: 0.0667, AUC: 0.8180
+Client 10: Acc: 0.0833, AUC: 0.7967
+Client 11: Acc: 0.0500, AUC: 0.8141
+Client 12: Acc: 0.1000, AUC: 0.7819
+Client 13: Acc: 0.0833, AUC: 0.8414
+Client 14: Acc: 0.1333, AUC: 0.8139
+Client 15: Acc: 0.1167, AUC: 0.8175
+Client 16: Acc: 0.1000, AUC: 0.8233
+Client 17: Acc: 0.0667, AUC: 0.8274
+Client 18: Acc: 0.0833, AUC: 0.8364
+Client 19: Acc: 0.0667, AUC: 0.8613
+Client 0: Train loss: 9.6042
+Client 1: Train loss: 9.6101
+Client 2: Train loss: 9.6688
+Client 3: Train loss: 9.6488
+Client 4: Train loss: 9.6053
+Client 5: Train loss: 9.6122
+Client 6: Train loss: 9.6721
+Client 7: Train loss: 9.6606
+Client 8: Train loss: 9.6195
+Client 9: Train loss: 9.6146
+Client 10: Train loss: 9.6451
+Client 11: Train loss: 9.6319
+Client 12: Train loss: 9.6744
+Client 13: Train loss: 9.6203
+Client 14: Train loss: 9.6813
+Client 15: Train loss: 9.6634
+Client 16: Train loss: 9.6363
+Client 17: Train loss: 9.6776
+Client 18: Train loss: 9.6470
+Client 19: Train loss: 9.5754
+Averaged Train Loss: 9.6381
+Averaged Test Accuracy: 0.0850
+Averaged Test AUC: 0.8176
+Std Test Accuracy: 0.0302
+Std Test AUC: 0.0206
+-------------------------------------------------- Round time: 43.91s
+Selected Clients in Round 2: 20
+
+-------------Round 2-------------
+Client 0: Acc: 0.0833, AUC: 0.9464
+Client 1: Acc: 0.0667, AUC: 0.9512
+Client 2: Acc: 0.1000, AUC: 0.9549
+Client 3: Acc: 0.0333, AUC: 0.9432
+Client 4: Acc: 0.1167, AUC: 0.9569
+Client 5: Acc: 0.0500, AUC: 0.9514
+Client 6: Acc: 0.0833, AUC: 0.9507
+Client 7: Acc: 0.0667, AUC: 0.9480
+Client 8: Acc: 0.1000, AUC: 0.9578
+Client 9: Acc: 0.0500, AUC: 0.9512
+Client 10: Acc: 0.0833, AUC: 0.9518
+Client 11: Acc: 0.0667, AUC: 0.9525
+Client 12: Acc: 0.0667, AUC: 0.9495
+Client 13: Acc: 0.0667, AUC: 0.9541
+Client 14: Acc: 0.1333, AUC: 0.9581
+Client 15: Acc: 0.1000, AUC: 0.9543
+Client 16: Acc: 0.0833, AUC: 0.9522
+Client 17: Acc: 0.0667, AUC: 0.9500
+Client 18: Acc: 0.1500, AUC: 0.9545
+Client 19: Acc: 0.0500, AUC: 0.9432
+Client 0: Train loss: 7.9935
+Client 1: Train loss: 8.0325
+Client 2: Train loss: 8.0585
+Client 3: Train loss: 8.0209
+Client 4: Train loss: 8.0429
+Client 5: Train loss: 8.0393
+Client 6: Train loss: 8.0344
+Client 7: Train loss: 8.0079
+Client 8: Train loss: 8.0622
+Client 9: Train loss: 8.0360
+Client 10: Train loss: 8.0379
+Client 11: Train loss: 8.0435
+Client 12: Train loss: 8.0098
+Client 13: Train loss: 8.0195
+Client 14: Train loss: 8.0616
+Client 15: Train loss: 8.0648
+Client 16: Train loss: 8.0176
+Client 17: Train loss: 8.0376
+Client 18: Train loss: 8.0256
+Client 19: Train loss: 8.1159
+Averaged Train Loss: 8.0385
+Averaged Test Accuracy: 0.0808
+Averaged Test AUC: 0.9516
+Std Test Accuracy: 0.0285
+Std Test AUC: 0.0041
+-------------------------------------------------- Round time: 44.46s
+Selected Clients in Round 3: 20
+
+-------------Round 3-------------
+Client 0: Acc: 0.0500, AUC: 0.9432
+Client 1: Acc: 0.0667, AUC: 0.9514
+Client 2: Acc: 0.0667, AUC: 0.9505
+Client 3: Acc: 0.0500, AUC: 0.9434
+Client 4: Acc: 0.1167, AUC: 0.9508
+Client 5: Acc: 0.0500, AUC: 0.9540
+Client 6: Acc: 0.0833, AUC: 0.9526
+Client 7: Acc: 0.0667, AUC: 0.9478
+Client 8: Acc: 0.1000, AUC: 0.9563
+Client 9: Acc: 0.0667, AUC: 0.9498
+Client 10: Acc: 0.0833, AUC: 0.9542
+Client 11: Acc: 0.1000, AUC: 0.9554
+Client 12: Acc: 0.1500, AUC: 0.9558
+Client 13: Acc: 0.0833, AUC: 0.9554
+Client 14: Acc: 0.0667, AUC: 0.9542
+Client 15: Acc: 0.1333, AUC: 0.9563
+Client 16: Acc: 0.0833, AUC: 0.9569
+Client 17: Acc: 0.0500, AUC: 0.9515
+Client 18: Acc: 0.0833, AUC: 0.9543
+Client 19: Acc: 0.1000, AUC: 0.9516
+Client 0: Train loss: 7.8248
+Client 1: Train loss: 7.8778
+Client 2: Train loss: 7.8478
+Client 3: Train loss: 7.8463
+Client 4: Train loss: 7.8710
+Client 5: Train loss: 7.8577
+Client 6: Train loss: 7.8727
+Client 7: Train loss: 7.8124
+Client 8: Train loss: 7.8603
+Client 9: Train loss: 7.8853
+Client 10: Train loss: 7.9076
+Client 11: Train loss: 7.8485
+Client 12: Train loss: 7.8511
+Client 13: Train loss: 7.8510
+Client 14: Train loss: 7.8581
+Client 15: Train loss: 7.8771
+Client 16: Train loss: 7.8778
+Client 17: Train loss: 7.8712
+Client 18: Train loss: 7.8425
+Client 19: Train loss: 7.9968
+Averaged Train Loss: 7.8676
+Averaged Test Accuracy: 0.0825
+Averaged Test AUC: 0.9523
+Std Test Accuracy: 0.0271
+Std Test AUC: 0.0038
+-------------------------------------------------- Round time: 44.76s
+Selected Clients in Round 4: 20
+
+-------------Round 4-------------
+Client 0: Acc: 0.0833, AUC: 0.9454
+Client 1: Acc: 0.0833, AUC: 0.9532
+Client 2: Acc: 0.0667, AUC: 0.9513
+Client 3: Acc: 0.1333, AUC: 0.9490
+Client 4: Acc: 0.1167, AUC: 0.9546
+Client 5: Acc: 0.1500, AUC: 0.9536
+Client 6: Acc: 0.0833, AUC: 0.9580
+Client 7: Acc: 0.0667, AUC: 0.9501
+Client 8: Acc: 0.1000, AUC: 0.9565
+Client 9: Acc: 0.1000, AUC: 0.9588
+Client 10: Acc: 0.1000, AUC: 0.9561
+Client 11: Acc: 0.1167, AUC: 0.9570
+Client 12: Acc: 0.0667, AUC: 0.9517
+Client 13: Acc: 0.1000, AUC: 0.9544
+Client 14: Acc: 0.1167, AUC: 0.9553
+Client 15: Acc: 0.0667, AUC: 0.9538
+Client 16: Acc: 0.0833, AUC: 0.9573
+Client 17: Acc: 0.0667, AUC: 0.9533
+Client 18: Acc: 0.0833, AUC: 0.9520
+Client 19: Acc: 0.1000, AUC: 0.9429
+Client 0: Train loss: 7.7246
+Client 1: Train loss: 7.8262
+Client 2: Train loss: 7.7654
+Client 3: Train loss: 7.7404
+Client 4: Train loss: 7.8526
+Client 5: Train loss: 7.8006
+Client 6: Train loss: 7.7824
+Client 7: Train loss: 7.7516
+Client 8: Train loss: 7.7621
+Client 9: Train loss: 7.7852
+Client 10: Train loss: 7.8546
+Client 11: Train loss: 7.8040
+Client 12: Train loss: 7.7626
+Client 13: Train loss: 7.7725
+Client 14: Train loss: 7.7647
+Client 15: Train loss: 7.7774
+Client 16: Train loss: 7.7644
+Client 17: Train loss: 7.7772
+Client 18: Train loss: 7.7841
+Client 19: Train loss: 7.8324
+Averaged Train Loss: 7.7845
+Averaged Test Accuracy: 0.0942
+Averaged Test AUC: 0.9532
+Std Test Accuracy: 0.0231
+Std Test AUC: 0.0040
+-------------------------------------------------- Round time: 43.61s
+Selected Clients in Round 5: 20
+
+-------------Round 5-------------
+Client 0: Acc: 0.0833, AUC: 0.9523
+Client 1: Acc: 0.0667, AUC: 0.9569
+Client 2: Acc: 0.1333, AUC: 0.9578
+Client 3: Acc: 0.1000, AUC: 0.9556
+Client 4: Acc: 0.1167, AUC: 0.9578
+Client 5: Acc: 0.0667, AUC: 0.9541
+Client 6: Acc: 0.0833, AUC: 0.9596
+Client 7: Acc: 0.0833, AUC: 0.9503
+Client 8: Acc: 0.0500, AUC: 0.9584
+Client 9: Acc: 0.0500, AUC: 0.9496
+Client 10: Acc: 0.1667, AUC: 0.9581
+Client 11: Acc: 0.1167, AUC: 0.9560
+Client 12: Acc: 0.1500, AUC: 0.9537
+Client 13: Acc: 0.0833, AUC: 0.9513
+Client 14: Acc: 0.0667, AUC: 0.9548
+Client 15: Acc: 0.1500, AUC: 0.9567
+Client 16: Acc: 0.0833, AUC: 0.9576
+Client 17: Acc: 0.1167, AUC: 0.9523
+Client 18: Acc: 0.0667, AUC: 0.9561
+Client 19: Acc: 0.1500, AUC: 0.9455
+Client 0: Train loss: 7.6803
+Client 1: Train loss: 7.7158
+Client 2: Train loss: 7.7320
+Client 3: Train loss: 7.6946
+Client 4: Train loss: 7.7492
+Client 5: Train loss: 7.7447
+Client 6: Train loss: 7.7525
+Client 7: Train loss: 7.7088
+Client 8: Train loss: 7.7076
+Client 9: Train loss: 7.7622
+Client 10: Train loss: 7.7170
+Client 11: Train loss: 7.7489
+Client 12: Train loss: 7.7255
+Client 13: Train loss: 7.7148
+Client 14: Train loss: 7.7276
+Client 15: Train loss: 7.7632
+Client 16: Train loss: 7.7036
+Client 17: Train loss: 7.7808
+Client 18: Train loss: 7.6979
+Client 19: Train loss: 7.8190
+Averaged Train Loss: 7.7328
+Averaged Test Accuracy: 0.0992
+Averaged Test AUC: 0.9547
+Std Test Accuracy: 0.0351
+Std Test AUC: 0.0035
+-------------------------------------------------- Round time: 46.02s
+Selected Clients in Round 6: 20
+
+-------------Round 6-------------
+Client 0: Acc: 0.0833, AUC: 0.9565
+Client 1: Acc: 0.1000, AUC: 0.9514
+Client 2: Acc: 0.0667, AUC: 0.9542
+Client 3: Acc: 0.1000, AUC: 0.9517
+Client 4: Acc: 0.0833, AUC: 0.9604
+Client 5: Acc: 0.1000, AUC: 0.9574
+Client 6: Acc: 0.0833, AUC: 0.9582
+Client 7: Acc: 0.0667, AUC: 0.9532
+Client 8: Acc: 0.1167, AUC: 0.9585
+Client 9: Acc: 0.1500, AUC: 0.9535
+Client 10: Acc: 0.1000, AUC: 0.9616
+Client 11: Acc: 0.1000, AUC: 0.9559
+Client 12: Acc: 0.1500, AUC: 0.9504
+Client 13: Acc: 0.0833, AUC: 0.9542
+Client 14: Acc: 0.1000, AUC: 0.9587
+Client 15: Acc: 0.0667, AUC: 0.9521
+Client 16: Acc: 0.1833, AUC: 0.9646
+Client 17: Acc: 0.1000, AUC: 0.9502
+Client 18: Acc: 0.1500, AUC: 0.9583
+Client 19: Acc: 0.1000, AUC: 0.9546
+Client 0: Train loss: 7.6737
+Client 1: Train loss: 7.6850
+Client 2: Train loss: 7.7310
+Client 3: Train loss: 7.6521
+Client 4: Train loss: 7.7497
+Client 5: Train loss: 7.7084
+Client 6: Train loss: 7.6818
+Client 7: Train loss: 7.6787
+Client 8: Train loss: 7.6934
+Client 9: Train loss: 7.6880
+Client 10: Train loss: 7.6720
+Client 11: Train loss: 7.7353
+Client 12: Train loss: 7.6307
+Client 13: Train loss: 7.6683
+Client 14: Train loss: 7.7294
+Client 15: Train loss: 7.6757
+Client 16: Train loss: 7.6670
+Client 17: Train loss: 7.6821
+Client 18: Train loss: 7.6566
+Client 19: Train loss: 7.7845
+Averaged Train Loss: 7.6927
+Averaged Test Accuracy: 0.1042
+Averaged Test AUC: 0.9558
+Std Test Accuracy: 0.0307
+Std Test AUC: 0.0038
+-------------------------------------------------- Round time: 45.44s
+Selected Clients in Round 7: 20
+
+-------------Round 7-------------
+Client 0: Acc: 0.0833, AUC: 0.9559
+Client 1: Acc: 0.1000, AUC: 0.9538
+Client 2: Acc: 0.1000, AUC: 0.9527
+Client 3: Acc: 0.0667, AUC: 0.9470
+Client 4: Acc: 0.0667, AUC: 0.9584
+Client 5: Acc: 0.0500, AUC: 0.9577
+Client 6: Acc: 0.0833, AUC: 0.9589
+Client 7: Acc: 0.0833, AUC: 0.9557
+Client 8: Acc: 0.1167, AUC: 0.9611
+Client 9: Acc: 0.1667, AUC: 0.9593
+Client 10: Acc: 0.1667, AUC: 0.9597
+Client 11: Acc: 0.1000, AUC: 0.9555
+Client 12: Acc: 0.0833, AUC: 0.9563
+Client 13: Acc: 0.1667, AUC: 0.9548
+Client 14: Acc: 0.0667, AUC: 0.9583
+Client 15: Acc: 0.1167, AUC: 0.9526
+Client 16: Acc: 0.1000, AUC: 0.9581
+Client 17: Acc: 0.2333, AUC: 0.9605
+Client 18: Acc: 0.1000, AUC: 0.9579
+Client 19: Acc: 0.1000, AUC: 0.9487
+Client 0: Train loss: 7.6090
+Client 1: Train loss: 7.6687
+Client 2: Train loss: 7.6613
+Client 3: Train loss: 7.6358
+Client 4: Train loss: 7.6637
+Client 5: Train loss: 7.6598
+Client 6: Train loss: 7.6597
+Client 7: Train loss: 7.6238
+Client 8: Train loss: 7.6546
+Client 9: Train loss: 7.6501
+Client 10: Train loss: 7.6314
+Client 11: Train loss: 7.6212
+Client 12: Train loss: 7.6161
+Client 13: Train loss: 7.6206
+Client 14: Train loss: 7.6869
+Client 15: Train loss: 7.6643
+Client 16: Train loss: 7.6499
+Client 17: Train loss: 7.7249
+Client 18: Train loss: 7.6020
+Client 19: Train loss: 7.7264
+Averaged Train Loss: 7.6519
+Averaged Test Accuracy: 0.1075
+Averaged Test AUC: 0.9561
+Std Test Accuracy: 0.0433
+Std Test AUC: 0.0036
+-------------------------------------------------- Round time: 42.55s
+Selected Clients in Round 8: 20
+
+-------------Round 8-------------
+Client 0: Acc: 0.0833, AUC: 0.9572
+Client 1: Acc: 0.1000, AUC: 0.9583
+Client 2: Acc: 0.1000, AUC: 0.9549
+Client 3: Acc: 0.0333, AUC: 0.9531
+Client 4: Acc: 0.1333, AUC: 0.9543
+Client 5: Acc: 0.1000, AUC: 0.9577
+Client 6: Acc: 0.1500, AUC: 0.9612
+Client 7: Acc: 0.0833, AUC: 0.9629
+Client 8: Acc: 0.1333, AUC: 0.9598
+Client 9: Acc: 0.1500, AUC: 0.9523
+Client 10: Acc: 0.2333, AUC: 0.9622
+Client 11: Acc: 0.0667, AUC: 0.9541
+Client 12: Acc: 0.1667, AUC: 0.9566
+Client 13: Acc: 0.0833, AUC: 0.9548
+Client 14: Acc: 0.1667, AUC: 0.9598
+Client 15: Acc: 0.1667, AUC: 0.9616
+Client 16: Acc: 0.1000, AUC: 0.9590
+Client 17: Acc: 0.1167, AUC: 0.9573
+Client 18: Acc: 0.1333, AUC: 0.9616
+Client 19: Acc: 0.0667, AUC: 0.9493
+Client 0: Train loss: 7.5812
+Client 1: Train loss: 7.6234
+Client 2: Train loss: 7.5768
+Client 3: Train loss: 7.6185
+Client 4: Train loss: 7.6348
+Client 5: Train loss: 7.6255
+Client 6: Train loss: 7.6501
+Client 7: Train loss: 7.5734
+Client 8: Train loss: 7.6048
+Client 9: Train loss: 7.6167
+Client 10: Train loss: 7.6208
+Client 11: Train loss: 7.6235
+Client 12: Train loss: 7.5944
+Client 13: Train loss: 7.6170
+Client 14: Train loss: 7.5886
+Client 15: Train loss: 7.6328
+Client 16: Train loss: 7.6586
+Client 17: Train loss: 7.6427
+Client 18: Train loss: 7.5987
+Client 19: Train loss: 7.6883
+Averaged Train Loss: 7.6189
+Averaged Test Accuracy: 0.1183
+Averaged Test AUC: 0.9574
+Std Test Accuracy: 0.0450
+Std Test AUC: 0.0036
+-------------------------------------------------- Round time: 43.42s
+Selected Clients in Round 9: 20
+
+-------------Round 9-------------
+Client 0: Acc: 0.0833, AUC: 0.9571
+Client 1: Acc: 0.1000, AUC: 0.9591
+Client 2: Acc: 0.0667, AUC: 0.9562
+Client 3: Acc: 0.0500, AUC: 0.9505
+Client 4: Acc: 0.1833, AUC: 0.9594
+Client 5: Acc: 0.1000, AUC: 0.9628
+Client 6: Acc: 0.1000, AUC: 0.9567
+Client 7: Acc: 0.0833, AUC: 0.9565
+Client 8: Acc: 0.1333, AUC: 0.9606
+Client 9: Acc: 0.0833, AUC: 0.9526
+Client 10: Acc: 0.1833, AUC: 0.9641
+Client 11: Acc: 0.1167, AUC: 0.9575
+Client 12: Acc: 0.1500, AUC: 0.9559
+Client 13: Acc: 0.1000, AUC: 0.9570
+Client 14: Acc: 0.1167, AUC: 0.9611
+Client 15: Acc: 0.1667, AUC: 0.9643
+Client 16: Acc: 0.1167, AUC: 0.9579
+Client 17: Acc: 0.0833, AUC: 0.9557
+Client 18: Acc: 0.0833, AUC: 0.9644
+Client 19: Acc: 0.0333, AUC: 0.9497
+Client 0: Train loss: 7.5585
+Client 1: Train loss: 7.6083
+Client 2: Train loss: 7.6022
+Client 3: Train loss: 7.5657
+Client 4: Train loss: 7.5926
+Client 5: Train loss: 7.6164
+Client 6: Train loss: 7.6326
+Client 7: Train loss: 7.5392
+Client 8: Train loss: 7.5950
+Client 9: Train loss: 7.6178
+Client 10: Train loss: 7.5695
+Client 11: Train loss: 7.5868
+Client 12: Train loss: 7.5963
+Client 13: Train loss: 7.5829
+Client 14: Train loss: 7.5948
+Client 15: Train loss: 7.5817
+Client 16: Train loss: 7.6160
+Client 17: Train loss: 7.6177
+Client 18: Train loss: 7.5640
+Client 19: Train loss: 7.6567
+Averaged Train Loss: 7.5951
+Averaged Test Accuracy: 0.1067
+Averaged Test AUC: 0.9580
+Std Test Accuracy: 0.0396
+Std Test AUC: 0.0041
+-------------------------------------------------- Round time: 41.85s
+Selected Clients in Round 10: 20
+
+-------------Round 10-------------
+Client 0: Acc: 0.0500, AUC: 0.9507
+Client 1: Acc: 0.0833, AUC: 0.9586
+Client 2: Acc: 0.0833, AUC: 0.9593
+Client 3: Acc: 0.0833, AUC: 0.9585
+Client 4: Acc: 0.1000, AUC: 0.9563
+Client 5: Acc: 0.1833, AUC: 0.9618
+Client 6: Acc: 0.1000, AUC: 0.9597
+Client 7: Acc: 0.1167, AUC: 0.9575
+Client 8: Acc: 0.1000, AUC: 0.9618
+Client 9: Acc: 0.1500, AUC: 0.9556
+Client 10: Acc: 0.1667, AUC: 0.9634
+Client 11: Acc: 0.1000, AUC: 0.9553
+Client 12: Acc: 0.1500, AUC: 0.9612
+Client 13: Acc: 0.1167, AUC: 0.9652
+Client 14: Acc: 0.0833, AUC: 0.9649
+Client 15: Acc: 0.1167, AUC: 0.9645
+Client 16: Acc: 0.0833, AUC: 0.9598
+Client 17: Acc: 0.1000, AUC: 0.9589
+Client 18: Acc: 0.2167, AUC: 0.9653
+Client 19: Acc: 0.0500, AUC: 0.9446
+Client 0: Train loss: 7.5263
+Client 1: Train loss: 7.6178
+Client 2: Train loss: 7.5396
+Client 3: Train loss: 7.5344
+Client 4: Train loss: 7.5585
+Client 5: Train loss: 7.5418
+Client 6: Train loss: 7.5613
+Client 7: Train loss: 7.5223
+Client 8: Train loss: 7.5857
+Client 9: Train loss: 7.5692
+Client 10: Train loss: 7.5448
+Client 11: Train loss: 7.5776
+Client 12: Train loss: 7.5178
+Client 13: Train loss: 7.5470
+Client 14: Train loss: 7.5577
+Client 15: Train loss: 7.5812
+Client 16: Train loss: 7.5522
+Client 17: Train loss: 7.5447
+Client 18: Train loss: 7.5234
+Client 19: Train loss: 7.6242
+Averaged Train Loss: 7.5568
+Averaged Test Accuracy: 0.1117
+Averaged Test AUC: 0.9591
+Std Test Accuracy: 0.0415
+Std Test AUC: 0.0050
+-------------------------------------------------- Round time: 39.20s
+Selected Clients in Round 11: 20
+
+-------------Round 11-------------
+Client 0: Acc: 0.1167, AUC: 0.9598
+Client 1: Acc: 0.0833, AUC: 0.9540
+Client 2: Acc: 0.2167, AUC: 0.9607
+Client 3: Acc: 0.1500, AUC: 0.9548
+Client 4: Acc: 0.1667, AUC: 0.9598
+Client 5: Acc: 0.1667, AUC: 0.9585
+Client 6: Acc: 0.0500, AUC: 0.9603
+Client 7: Acc: 0.1500, AUC: 0.9565
+Client 8: Acc: 0.1500, AUC: 0.9580
+Client 9: Acc: 0.1500, AUC: 0.9618
+Client 10: Acc: 0.2000, AUC: 0.9673
+Client 11: Acc: 0.2000, AUC: 0.9625
+Client 12: Acc: 0.1333, AUC: 0.9588
+Client 13: Acc: 0.1333, AUC: 0.9640
+Client 14: Acc: 0.2500, AUC: 0.9596
+Client 15: Acc: 0.1000, AUC: 0.9629
+Client 16: Acc: 0.1833, AUC: 0.9669
+Client 17: Acc: 0.1500, AUC: 0.9589
+Client 18: Acc: 0.1167, AUC: 0.9658
+Client 19: Acc: 0.0500, AUC: 0.9419
+Client 0: Train loss: 7.5083
+Client 1: Train loss: 7.5573
+Client 2: Train loss: 7.5022
+Client 3: Train loss: 7.4696
+Client 4: Train loss: 7.5380
+Client 5: Train loss: 7.4971
+Client 6: Train loss: 7.5747
+Client 7: Train loss: 7.4784
+Client 8: Train loss: 7.5695
+Client 9: Train loss: 7.5369
+Client 10: Train loss: 7.4774
+Client 11: Train loss: 7.5223
+Client 12: Train loss: 7.4954
+Client 13: Train loss: 7.5053
+Client 14: Train loss: 7.5128
+Client 15: Train loss: 7.5421
+Client 16: Train loss: 7.5137
+Client 17: Train loss: 7.5236
+Client 18: Train loss: 7.5026
+Client 19: Train loss: 7.5592
+Averaged Train Loss: 7.5195
+Averaged Test Accuracy: 0.1458
+Averaged Test AUC: 0.9596
+Std Test Accuracy: 0.0502
+Std Test AUC: 0.0054
+-------------------------------------------------- Round time: 25.96s
+Selected Clients in Round 12: 20
+
+-------------Round 12-------------
+Client 0: Acc: 0.1333, AUC: 0.9555
+Client 1: Acc: 0.0833, AUC: 0.9585
+Client 2: Acc: 0.1833, AUC: 0.9663
+Client 3: Acc: 0.2000, AUC: 0.9604
+Client 4: Acc: 0.2167, AUC: 0.9691
+Client 5: Acc: 0.1333, AUC: 0.9627
+Client 6: Acc: 0.0333, AUC: 0.9583
+Client 7: Acc: 0.1500, AUC: 0.9576
+Client 8: Acc: 0.2000, AUC: 0.9586
+Client 9: Acc: 0.1667, AUC: 0.9613
+Client 10: Acc: 0.1833, AUC: 0.9667
+Client 11: Acc: 0.1500, AUC: 0.9630
+Client 12: Acc: 0.0833, AUC: 0.9580
+Client 13: Acc: 0.1667, AUC: 0.9653
+Client 14: Acc: 0.2667, AUC: 0.9679
+Client 15: Acc: 0.1667, AUC: 0.9679
+Client 16: Acc: 0.2333, AUC: 0.9691
+Client 17: Acc: 0.1833, AUC: 0.9660
+Client 18: Acc: 0.1667, AUC: 0.9643
+Client 19: Acc: 0.0667, AUC: 0.9521
+Client 0: Train loss: 7.4491
+Client 1: Train loss: 7.5141
+Client 2: Train loss: 7.4655
+Client 3: Train loss: 7.3894
+Client 4: Train loss: 7.4597
+Client 5: Train loss: 7.4986
+Client 6: Train loss: 7.5450
+Client 7: Train loss: 7.4345
+Client 8: Train loss: 7.4978
+Client 9: Train loss: 7.4806
+Client 10: Train loss: 7.4478
+Client 11: Train loss: 7.5332
+Client 12: Train loss: 7.5126
+Client 13: Train loss: 7.4528
+Client 14: Train loss: 7.4401
+Client 15: Train loss: 7.4869
+Client 16: Train loss: 7.4336
+Client 17: Train loss: 7.4597
+Client 18: Train loss: 7.4418
+Client 19: Train loss: 7.5050
+Averaged Train Loss: 7.4726
+Averaged Test Accuracy: 0.1583
+Averaged Test AUC: 0.9624
+Std Test Accuracy: 0.0561
+Std Test AUC: 0.0048
+-------------------------------------------------- Round time: 22.29s
+Selected Clients in Round 13: 20
+
+-------------Round 13-------------
+Client 0: Acc: 0.1333, AUC: 0.9612
+Client 1: Acc: 0.0833, AUC: 0.9588
+Client 2: Acc: 0.1500, AUC: 0.9655
+Client 3: Acc: 0.2500, AUC: 0.9605
+Client 4: Acc: 0.1667, AUC: 0.9707
+Client 5: Acc: 0.2833, AUC: 0.9690
+Client 6: Acc: 0.0833, AUC: 0.9628
+Client 7: Acc: 0.1333, AUC: 0.9588
+Client 8: Acc: 0.2167, AUC: 0.9655
+Client 9: Acc: 0.1667, AUC: 0.9640
+Client 10: Acc: 0.1833, AUC: 0.9673
+Client 11: Acc: 0.2333, AUC: 0.9665
+Client 12: Acc: 0.1000, AUC: 0.9620
+Client 13: Acc: 0.1500, AUC: 0.9647
+Client 14: Acc: 0.2000, AUC: 0.9664
+Client 15: Acc: 0.1500, AUC: 0.9637
+Client 16: Acc: 0.1500, AUC: 0.9703
+Client 17: Acc: 0.1667, AUC: 0.9649
+Client 18: Acc: 0.1000, AUC: 0.9660
+Client 19: Acc: 0.0667, AUC: 0.9503
+Client 0: Train loss: 7.3779
+Client 1: Train loss: 7.5126
+Client 2: Train loss: 7.4795
+Client 3: Train loss: 7.3766
+Client 4: Train loss: 7.4873
+Client 5: Train loss: 7.4385
+Client 6: Train loss: 7.4824
+Client 7: Train loss: 7.4178
+Client 8: Train loss: 7.4356
+Client 9: Train loss: 7.4529
+Client 10: Train loss: 7.4268
+Client 11: Train loss: 7.4402
+Client 12: Train loss: 7.3897
+Client 13: Train loss: 7.4451
+Client 14: Train loss: 7.4399
+Client 15: Train loss: 7.4725
+Client 16: Train loss: 7.4037
+Client 17: Train loss: 7.4639
+Client 18: Train loss: 7.4019
+Client 19: Train loss: 7.4878
+Averaged Train Loss: 7.4419
+Averaged Test Accuracy: 0.1583
+Averaged Test AUC: 0.9639
+Std Test Accuracy: 0.0564
+Std Test AUC: 0.0045
+-------------------------------------------------- Round time: 22.20s
+Selected Clients in Round 14: 20
+
+-------------Round 14-------------
+Client 0: Acc: 0.2333, AUC: 0.9662
+Client 1: Acc: 0.1833, AUC: 0.9623
+Client 2: Acc: 0.2000, AUC: 0.9657
+Client 3: Acc: 0.2500, AUC: 0.9612
+Client 4: Acc: 0.2667, AUC: 0.9701
+Client 5: Acc: 0.2000, AUC: 0.9663
+Client 6: Acc: 0.0833, AUC: 0.9649
+Client 7: Acc: 0.1167, AUC: 0.9575
+Client 8: Acc: 0.2000, AUC: 0.9689
+Client 9: Acc: 0.2500, AUC: 0.9688
+Client 10: Acc: 0.1333, AUC: 0.9668
+Client 11: Acc: 0.2333, AUC: 0.9651
+Client 12: Acc: 0.1667, AUC: 0.9642
+Client 13: Acc: 0.2000, AUC: 0.9681
+Client 14: Acc: 0.3000, AUC: 0.9665
+Client 15: Acc: 0.1333, AUC: 0.9652
+Client 16: Acc: 0.3000, AUC: 0.9721
+Client 17: Acc: 0.2000, AUC: 0.9655
+Client 18: Acc: 0.2333, AUC: 0.9668
+Client 19: Acc: 0.0833, AUC: 0.9536
+Client 0: Train loss: 7.3526
+Client 1: Train loss: 7.4216
+Client 2: Train loss: 7.3893
+Client 3: Train loss: 7.2862
+Client 4: Train loss: 7.3822
+Client 5: Train loss: 7.4102
+Client 6: Train loss: 7.4373
+Client 7: Train loss: 7.3886
+Client 8: Train loss: 7.4462
+Client 9: Train loss: 7.3904
+Client 10: Train loss: 7.3280
+Client 11: Train loss: 7.3965
+Client 12: Train loss: 7.3923
+Client 13: Train loss: 7.4339
+Client 14: Train loss: 7.3478
+Client 15: Train loss: 7.4219
+Client 16: Train loss: 7.3616
+Client 17: Train loss: 7.4143
+Client 18: Train loss: 7.3650
+Client 19: Train loss: 7.4880
+Averaged Train Loss: 7.3932
+Averaged Test Accuracy: 0.1983
+Averaged Test AUC: 0.9653
+Std Test Accuracy: 0.0621
+Std Test AUC: 0.0041
+-------------------------------------------------- Round time: 22.91s
+Selected Clients in Round 15: 20
+
+-------------Round 15-------------
+Client 0: Acc: 0.1667, AUC: 0.9630
+Client 1: Acc: 0.2667, AUC: 0.9659
+Client 2: Acc: 0.2167, AUC: 0.9645
+Client 3: Acc: 0.2333, AUC: 0.9611
+Client 4: Acc: 0.2333, AUC: 0.9692
+Client 5: Acc: 0.1833, AUC: 0.9670
+Client 6: Acc: 0.2167, AUC: 0.9685
+Client 7: Acc: 0.1167, AUC: 0.9585
+Client 8: Acc: 0.2333, AUC: 0.9708
+Client 9: Acc: 0.2000, AUC: 0.9678
+Client 10: Acc: 0.2500, AUC: 0.9720
+Client 11: Acc: 0.1333, AUC: 0.9661
+Client 12: Acc: 0.2667, AUC: 0.9668
+Client 13: Acc: 0.1667, AUC: 0.9661
+Client 14: Acc: 0.2667, AUC: 0.9709
+Client 15: Acc: 0.1667, AUC: 0.9742
+Client 16: Acc: 0.1833, AUC: 0.9705
+Client 17: Acc: 0.2000, AUC: 0.9652
+Client 18: Acc: 0.2000, AUC: 0.9680
+Client 19: Acc: 0.1000, AUC: 0.9568
+Client 0: Train loss: 7.3372
+Client 1: Train loss: 7.4187
+Client 2: Train loss: 7.3294
+Client 3: Train loss: 7.3186
+Client 4: Train loss: 7.3952
+Client 5: Train loss: 7.3522
+Client 6: Train loss: 7.3589
+Client 7: Train loss: 7.2854
+Client 8: Train loss: 7.3964
+Client 9: Train loss: 7.3694
+Client 10: Train loss: 7.2913
+Client 11: Train loss: 7.3760
+Client 12: Train loss: 7.3207
+Client 13: Train loss: 7.3632
+Client 14: Train loss: 7.2853
+Client 15: Train loss: 7.3409
+Client 16: Train loss: 7.3100
+Client 17: Train loss: 7.3638
+Client 18: Train loss: 7.3455
+Client 19: Train loss: 7.4188
+Averaged Train Loss: 7.3492
+Averaged Test Accuracy: 0.2000
+Averaged Test AUC: 0.9667
+Std Test Accuracy: 0.0474
+Std Test AUC: 0.0043
+-------------------------------------------------- Round time: 22.97s
+Selected Clients in Round 16: 20
+
+-------------Round 16-------------
+Client 0: Acc: 0.1833, AUC: 0.9673
+Client 1: Acc: 0.1667, AUC: 0.9654
+Client 2: Acc: 0.2333, AUC: 0.9674
+Client 3: Acc: 0.1833, AUC: 0.9651
+Client 4: Acc: 0.2667, AUC: 0.9676
+Client 5: Acc: 0.2833, AUC: 0.9735
+Client 6: Acc: 0.1167, AUC: 0.9658
+Client 7: Acc: 0.1667, AUC: 0.9577
+Client 8: Acc: 0.2833, AUC: 0.9711
+Client 9: Acc: 0.1667, AUC: 0.9672
+Client 10: Acc: 0.2000, AUC: 0.9722
+Client 11: Acc: 0.1833, AUC: 0.9643
+Client 12: Acc: 0.2000, AUC: 0.9667
+Client 13: Acc: 0.1167, AUC: 0.9672
+Client 14: Acc: 0.2667, AUC: 0.9692
+Client 15: Acc: 0.1667, AUC: 0.9730
+Client 16: Acc: 0.2000, AUC: 0.9704
+Client 17: Acc: 0.2167, AUC: 0.9670
+Client 18: Acc: 0.2167, AUC: 0.9687
+Client 19: Acc: 0.1000, AUC: 0.9565
+Client 0: Train loss: 7.2678
+Client 1: Train loss: 7.3783
+Client 2: Train loss: 7.3095
+Client 3: Train loss: 7.2420
+Client 4: Train loss: 7.3756
+Client 5: Train loss: 7.2941
+Client 6: Train loss: 7.3283
+Client 7: Train loss: 7.3015
+Client 8: Train loss: 7.3626
+Client 9: Train loss: 7.3291
+Client 10: Train loss: 7.2558
+Client 11: Train loss: 7.3910
+Client 12: Train loss: 7.2931
+Client 13: Train loss: 7.3438
+Client 14: Train loss: 7.3215
+Client 15: Train loss: 7.3708
+Client 16: Train loss: 7.3145
+Client 17: Train loss: 7.3238
+Client 18: Train loss: 7.2806
+Client 19: Train loss: 7.4002
+Averaged Train Loss: 7.3246
+Averaged Test Accuracy: 0.1958
+Averaged Test AUC: 0.9672
+Std Test Accuracy: 0.0516
+Std Test AUC: 0.0042
+-------------------------------------------------- Round time: 24.51s
+Selected Clients in Round 17: 20
+
+-------------Round 17-------------
+Client 0: Acc: 0.1833, AUC: 0.9679
+Client 1: Acc: 0.1667, AUC: 0.9684
+Client 2: Acc: 0.2000, AUC: 0.9685
+Client 3: Acc: 0.2167, AUC: 0.9744
+Client 4: Acc: 0.2333, AUC: 0.9706
+Client 5: Acc: 0.2833, AUC: 0.9727
+Client 6: Acc: 0.2167, AUC: 0.9705
+Client 7: Acc: 0.1500, AUC: 0.9563
+Client 8: Acc: 0.2000, AUC: 0.9685
+Client 9: Acc: 0.1833, AUC: 0.9684
+Client 10: Acc: 0.2333, AUC: 0.9734
+Client 11: Acc: 0.2333, AUC: 0.9698
+Client 12: Acc: 0.2833, AUC: 0.9664
+Client 13: Acc: 0.1500, AUC: 0.9708
+Client 14: Acc: 0.3000, AUC: 0.9681
+Client 15: Acc: 0.2167, AUC: 0.9721
+Client 16: Acc: 0.2667, AUC: 0.9705
+Client 17: Acc: 0.1500, AUC: 0.9674
+Client 18: Acc: 0.1333, AUC: 0.9676
+Client 19: Acc: 0.1667, AUC: 0.9617
+Client 0: Train loss: 7.2065
+Client 1: Train loss: 7.3569
+Client 2: Train loss: 7.2627
+Client 3: Train loss: 7.1682
+Client 4: Train loss: 7.3279
+Client 5: Train loss: 7.3393
+Client 6: Train loss: 7.2761
+Client 7: Train loss: 7.2471
+Client 8: Train loss: 7.3665
+Client 9: Train loss: 7.2666
+Client 10: Train loss: 7.2126
+Client 11: Train loss: 7.3174
+Client 12: Train loss: 7.2894
+Client 13: Train loss: 7.2895
+Client 14: Train loss: 7.3216
+Client 15: Train loss: 7.2806
+Client 16: Train loss: 7.2303
+Client 17: Train loss: 7.3271
+Client 18: Train loss: 7.2549
+Client 19: Train loss: 7.3408
+Averaged Train Loss: 7.2844
+Averaged Test Accuracy: 0.2083
+Averaged Test AUC: 0.9687
+Std Test Accuracy: 0.0479
+Std Test AUC: 0.0039
+-------------------------------------------------- Round time: 23.36s
+Selected Clients in Round 18: 20
+
+-------------Round 18-------------
+Client 0: Acc: 0.2167, AUC: 0.9652
+Client 1: Acc: 0.2333, AUC: 0.9697
+Client 2: Acc: 0.2333, AUC: 0.9698
+Client 3: Acc: 0.2667, AUC: 0.9734
+Client 4: Acc: 0.3333, AUC: 0.9738
+Client 5: Acc: 0.2167, AUC: 0.9747
+Client 6: Acc: 0.1833, AUC: 0.9681
+Client 7: Acc: 0.1333, AUC: 0.9555
+Client 8: Acc: 0.3167, AUC: 0.9727
+Client 9: Acc: 0.2333, AUC: 0.9710
+Client 10: Acc: 0.2000, AUC: 0.9725
+Client 11: Acc: 0.1667, AUC: 0.9681
+Client 12: Acc: 0.3500, AUC: 0.9707
+Client 13: Acc: 0.2000, AUC: 0.9677
+Client 14: Acc: 0.2833, AUC: 0.9731
+Client 15: Acc: 0.2667, AUC: 0.9736
+Client 16: Acc: 0.1833, AUC: 0.9681
+Client 17: Acc: 0.1833, AUC: 0.9662
+Client 18: Acc: 0.2000, AUC: 0.9673
+Client 19: Acc: 0.1000, AUC: 0.9595
+Client 0: Train loss: 7.1857
+Client 1: Train loss: 7.3506
+Client 2: Train loss: 7.2559
+Client 3: Train loss: 7.1051
+Client 4: Train loss: 7.3145
+Client 5: Train loss: 7.2576
+Client 6: Train loss: 7.2463
+Client 7: Train loss: 7.2969
+Client 8: Train loss: 7.2386
+Client 9: Train loss: 7.2570
+Client 10: Train loss: 7.2077
+Client 11: Train loss: 7.3036
+Client 12: Train loss: 7.2313
+Client 13: Train loss: 7.3010
+Client 14: Train loss: 7.2451
+Client 15: Train loss: 7.2482
+Client 16: Train loss: 7.2348
+Client 17: Train loss: 7.2875
+Client 18: Train loss: 7.2206
+Client 19: Train loss: 7.3262
+Averaged Train Loss: 7.2561
+Averaged Test Accuracy: 0.2250
+Averaged Test AUC: 0.9690
+Std Test Accuracy: 0.0622
+Std Test AUC: 0.0047
+-------------------------------------------------- Round time: 23.38s
+Selected Clients in Round 19: 20
+
+-------------Round 19-------------
+Client 0: Acc: 0.1667, AUC: 0.9649
+Client 1: Acc: 0.2000, AUC: 0.9679
+Client 2: Acc: 0.2833, AUC: 0.9727
+Client 3: Acc: 0.2333, AUC: 0.9698
+Client 4: Acc: 0.2000, AUC: 0.9711
+Client 5: Acc: 0.1667, AUC: 0.9721
+Client 6: Acc: 0.1833, AUC: 0.9686
+Client 7: Acc: 0.2000, AUC: 0.9551
+Client 8: Acc: 0.3000, AUC: 0.9734
+Client 9: Acc: 0.2167, AUC: 0.9711
+Client 10: Acc: 0.2167, AUC: 0.9731
+Client 11: Acc: 0.1833, AUC: 0.9689
+Client 12: Acc: 0.3167, AUC: 0.9692
+Client 13: Acc: 0.1833, AUC: 0.9709
+Client 14: Acc: 0.2333, AUC: 0.9742
+Client 15: Acc: 0.3000, AUC: 0.9730
+Client 16: Acc: 0.2333, AUC: 0.9710
+Client 17: Acc: 0.2500, AUC: 0.9698
+Client 18: Acc: 0.1500, AUC: 0.9716
+Client 19: Acc: 0.1000, AUC: 0.9614
+Client 0: Train loss: 7.2015
+Client 1: Train loss: 7.2889
+Client 2: Train loss: 7.2048
+Client 3: Train loss: 7.1129
+Client 4: Train loss: 7.2794
+Client 5: Train loss: 7.2407
+Client 6: Train loss: 7.2212
+Client 7: Train loss: 7.1736
+Client 8: Train loss: 7.2109
+Client 9: Train loss: 7.2083
+Client 10: Train loss: 7.1264
+Client 11: Train loss: 7.2817
+Client 12: Train loss: 7.1689
+Client 13: Train loss: 7.2250
+Client 14: Train loss: 7.2298
+Client 15: Train loss: 7.1901
+Client 16: Train loss: 7.1967
+Client 17: Train loss: 7.2186
+Client 18: Train loss: 7.1772
+Client 19: Train loss: 7.2634
+Averaged Train Loss: 7.2113
+Averaged Test Accuracy: 0.2158
+Averaged Test AUC: 0.9695
+Std Test Accuracy: 0.0536
+Std Test AUC: 0.0044
+-------------------------------------------------- Round time: 23.55s
+Selected Clients in Round 20: 20
+
+-------------Round 20-------------
+Client 0: Acc: 0.1667, AUC: 0.9625
+Client 1: Acc: 0.1500, AUC: 0.9673
+Client 2: Acc: 0.2167, AUC: 0.9695
+Client 3: Acc: 0.3167, AUC: 0.9701
+Client 4: Acc: 0.3000, AUC: 0.9718
+Client 5: Acc: 0.2833, AUC: 0.9762
+Client 6: Acc: 0.2833, AUC: 0.9706
+Client 7: Acc: 0.2667, AUC: 0.9609
+Client 8: Acc: 0.3167, AUC: 0.9734
+Client 9: Acc: 0.2167, AUC: 0.9718
+Client 10: Acc: 0.3333, AUC: 0.9744
+Client 11: Acc: 0.2000, AUC: 0.9725
+Client 12: Acc: 0.2667, AUC: 0.9686
+Client 13: Acc: 0.1333, AUC: 0.9721
+Client 14: Acc: 0.3167, AUC: 0.9746
+Client 15: Acc: 0.2500, AUC: 0.9750
+Client 16: Acc: 0.1833, AUC: 0.9741
+Client 17: Acc: 0.1667, AUC: 0.9714
+Client 18: Acc: 0.2500, AUC: 0.9716
+Client 19: Acc: 0.1167, AUC: 0.9604
+Client 0: Train loss: 7.1611
+Client 1: Train loss: 7.2959
+Client 2: Train loss: 7.1867
+Client 3: Train loss: 7.0276
+Client 4: Train loss: 7.2503
+Client 5: Train loss: 7.1573
+Client 6: Train loss: 7.1582
+Client 7: Train loss: 7.1282
+Client 8: Train loss: 7.2128
+Client 9: Train loss: 7.1908
+Client 10: Train loss: 7.0754
+Client 11: Train loss: 7.2658
+Client 12: Train loss: 7.1339
+Client 13: Train loss: 7.2176
+Client 14: Train loss: 7.1636
+Client 15: Train loss: 7.2007
+Client 16: Train loss: 7.1161
+Client 17: Train loss: 7.1996
+Client 18: Train loss: 7.1553
+Client 19: Train loss: 7.2993
+Averaged Train Loss: 7.1805
+Averaged Test Accuracy: 0.2367
+Averaged Test AUC: 0.9704
+Std Test Accuracy: 0.0657
+Std Test AUC: 0.0044
+-------------------------------------------------- Round time: 22.83s
+Selected Clients in Round 21: 20
+
+-------------Round 21-------------
+Client 0: Acc: 0.2667, AUC: 0.9667
+Client 1: Acc: 0.2000, AUC: 0.9709
+Client 2: Acc: 0.2000, AUC: 0.9686
+Client 3: Acc: 0.2500, AUC: 0.9704
+Client 4: Acc: 0.2833, AUC: 0.9724
+Client 5: Acc: 0.3333, AUC: 0.9779
+Client 6: Acc: 0.2667, AUC: 0.9736
+Client 7: Acc: 0.2000, AUC: 0.9567
+Client 8: Acc: 0.2500, AUC: 0.9728
+Client 9: Acc: 0.2333, AUC: 0.9710
+Client 10: Acc: 0.3500, AUC: 0.9770
+Client 11: Acc: 0.2167, AUC: 0.9718
+Client 12: Acc: 0.2500, AUC: 0.9690
+Client 13: Acc: 0.2333, AUC: 0.9716
+Client 14: Acc: 0.3167, AUC: 0.9745
+Client 15: Acc: 0.3167, AUC: 0.9725
+Client 16: Acc: 0.2167, AUC: 0.9722
+Client 17: Acc: 0.1667, AUC: 0.9709
+Client 18: Acc: 0.2000, AUC: 0.9699
+Client 19: Acc: 0.1333, AUC: 0.9570
+Client 0: Train loss: 7.1223
+Client 1: Train loss: 7.2637
+Client 2: Train loss: 7.1696
+Client 3: Train loss: 7.0041
+Client 4: Train loss: 7.2175
+Client 5: Train loss: 7.1484
+Client 6: Train loss: 7.1512
+Client 7: Train loss: 7.0956
+Client 8: Train loss: 7.1687
+Client 9: Train loss: 7.1536
+Client 10: Train loss: 7.0325
+Client 11: Train loss: 7.2729
+Client 12: Train loss: 7.1604
+Client 13: Train loss: 7.2316
+Client 14: Train loss: 7.1835
+Client 15: Train loss: 7.1785
+Client 16: Train loss: 7.0793
+Client 17: Train loss: 7.1944
+Client 18: Train loss: 7.1639
+Client 19: Train loss: 7.2163
+Averaged Train Loss: 7.1607
+Averaged Test Accuracy: 0.2442
+Averaged Test AUC: 0.9704
+Std Test Accuracy: 0.0548
+Std Test AUC: 0.0052
+-------------------------------------------------- Round time: 22.94s
+Selected Clients in Round 22: 20
+
+-------------Round 22-------------
+Client 0: Acc: 0.2500, AUC: 0.9694
+Client 1: Acc: 0.1667, AUC: 0.9694
+Client 2: Acc: 0.2667, AUC: 0.9690
+Client 3: Acc: 0.2333, AUC: 0.9720
+Client 4: Acc: 0.2667, AUC: 0.9721
+Client 5: Acc: 0.3333, AUC: 0.9769
+Client 6: Acc: 0.2667, AUC: 0.9722
+Client 7: Acc: 0.2500, AUC: 0.9571
+Client 8: Acc: 0.2833, AUC: 0.9743
+Client 9: Acc: 0.3000, AUC: 0.9726
+Client 10: Acc: 0.2667, AUC: 0.9761
+Client 11: Acc: 0.2667, AUC: 0.9720
+Client 12: Acc: 0.3333, AUC: 0.9666
+Client 13: Acc: 0.1000, AUC: 0.9714
+Client 14: Acc: 0.3000, AUC: 0.9755
+Client 15: Acc: 0.2667, AUC: 0.9754
+Client 16: Acc: 0.2500, AUC: 0.9738
+Client 17: Acc: 0.2167, AUC: 0.9696
+Client 18: Acc: 0.2167, AUC: 0.9695
+Client 19: Acc: 0.1667, AUC: 0.9623
+Client 0: Train loss: 7.0370
+Client 1: Train loss: 7.2701
+Client 2: Train loss: 7.1546
+Client 3: Train loss: 6.9671
+Client 4: Train loss: 7.2071
+Client 5: Train loss: 7.1044
+Client 6: Train loss: 7.1182
+Client 7: Train loss: 7.1047
+Client 8: Train loss: 7.1584
+Client 9: Train loss: 7.0814
+Client 10: Train loss: 7.0507
+Client 11: Train loss: 7.1930
+Client 12: Train loss: 7.1546
+Client 13: Train loss: 7.1836
+Client 14: Train loss: 7.1038
+Client 15: Train loss: 7.0938
+Client 16: Train loss: 7.0691
+Client 17: Train loss: 7.2247
+Client 18: Train loss: 7.1114
+Client 19: Train loss: 7.1847
+Averaged Train Loss: 7.1289
+Averaged Test Accuracy: 0.2500
+Averaged Test AUC: 0.9709
+Std Test Accuracy: 0.0550
+Std Test AUC: 0.0046
+-------------------------------------------------- Round time: 24.29s
+Selected Clients in Round 23: 20
+
+-------------Round 23-------------
+Client 0: Acc: 0.2667, AUC: 0.9683
+Client 1: Acc: 0.2000, AUC: 0.9730
+Client 2: Acc: 0.2333, AUC: 0.9674
+Client 3: Acc: 0.3333, AUC: 0.9696
+Client 4: Acc: 0.2833, AUC: 0.9741
+Client 5: Acc: 0.2167, AUC: 0.9781
+Client 6: Acc: 0.1833, AUC: 0.9719
+Client 7: Acc: 0.2500, AUC: 0.9559
+Client 8: Acc: 0.2333, AUC: 0.9710
+Client 9: Acc: 0.3000, AUC: 0.9714
+Client 10: Acc: 0.2333, AUC: 0.9758
+Client 11: Acc: 0.2333, AUC: 0.9725
+Client 12: Acc: 0.3000, AUC: 0.9663
+Client 13: Acc: 0.2000, AUC: 0.9735
+Client 14: Acc: 0.3500, AUC: 0.9745
+Client 15: Acc: 0.2500, AUC: 0.9753
+Client 16: Acc: 0.2333, AUC: 0.9700
+Client 17: Acc: 0.2000, AUC: 0.9756
+Client 18: Acc: 0.2833, AUC: 0.9740
+Client 19: Acc: 0.1500, AUC: 0.9639
+Client 0: Train loss: 7.0699
+Client 1: Train loss: 7.1934
+Client 2: Train loss: 7.1574
+Client 3: Train loss: 6.9376
+Client 4: Train loss: 7.1841
+Client 5: Train loss: 7.0969
+Client 6: Train loss: 7.1669
+Client 7: Train loss: 7.0568
+Client 8: Train loss: 7.1247
+Client 9: Train loss: 7.1021
+Client 10: Train loss: 7.0444
+Client 11: Train loss: 7.2085
+Client 12: Train loss: 7.1135
+Client 13: Train loss: 7.1653
+Client 14: Train loss: 7.0851
+Client 15: Train loss: 7.0937
+Client 16: Train loss: 7.0613
+Client 17: Train loss: 7.1251
+Client 18: Train loss: 7.0920
+Client 19: Train loss: 7.1491
+Averaged Train Loss: 7.1116
+Averaged Test Accuracy: 0.2467
+Averaged Test AUC: 0.9711
+Std Test Accuracy: 0.0493
+Std Test AUC: 0.0049
+-------------------------------------------------- Round time: 25.22s
+Selected Clients in Round 24: 20
+
+-------------Round 24-------------
+Client 0: Acc: 0.2333, AUC: 0.9698
+Client 1: Acc: 0.2167, AUC: 0.9730
+Client 2: Acc: 0.2833, AUC: 0.9714
+Client 3: Acc: 0.2333, AUC: 0.9715
+Client 4: Acc: 0.2167, AUC: 0.9723
+Client 5: Acc: 0.2667, AUC: 0.9789
+Client 6: Acc: 0.2500, AUC: 0.9736
+Client 7: Acc: 0.1500, AUC: 0.9506
+Client 8: Acc: 0.3000, AUC: 0.9741
+Client 9: Acc: 0.3167, AUC: 0.9722
+Client 10: Acc: 0.2333, AUC: 0.9758
+Client 11: Acc: 0.2500, AUC: 0.9725
+Client 12: Acc: 0.3167, AUC: 0.9681
+Client 13: Acc: 0.2167, AUC: 0.9745
+Client 14: Acc: 0.3000, AUC: 0.9770
+Client 15: Acc: 0.2667, AUC: 0.9769
+Client 16: Acc: 0.2500, AUC: 0.9703
+Client 17: Acc: 0.2667, AUC: 0.9772
+Client 18: Acc: 0.2500, AUC: 0.9725
+Client 19: Acc: 0.1167, AUC: 0.9616
+Client 0: Train loss: 7.0258
+Client 1: Train loss: 7.2388
+Client 2: Train loss: 7.1024
+Client 3: Train loss: 6.9890
+Client 4: Train loss: 7.1674
+Client 5: Train loss: 7.0929
+Client 6: Train loss: 7.0708
+Client 7: Train loss: 7.0911
+Client 8: Train loss: 7.1272
+Client 9: Train loss: 7.0589
+Client 10: Train loss: 7.0101
+Client 11: Train loss: 7.1730
+Client 12: Train loss: 7.0365
+Client 13: Train loss: 7.1346
+Client 14: Train loss: 7.0425
+Client 15: Train loss: 7.0925
+Client 16: Train loss: 7.0663
+Client 17: Train loss: 7.0975
+Client 18: Train loss: 7.0899
+Client 19: Train loss: 7.1587
+Averaged Train Loss: 7.0937
+Averaged Test Accuracy: 0.2467
+Averaged Test AUC: 0.9717
+Std Test Accuracy: 0.0488
+Std Test AUC: 0.0061
+-------------------------------------------------- Round time: 25.59s
+Selected Clients in Round 25: 20
+
+-------------Round 25-------------
+Client 0: Acc: 0.2833, AUC: 0.9702
+Client 1: Acc: 0.2333, AUC: 0.9748
+Client 2: Acc: 0.2333, AUC: 0.9702
+Client 3: Acc: 0.3000, AUC: 0.9734
+Client 4: Acc: 0.2333, AUC: 0.9702
+Client 5: Acc: 0.2167, AUC: 0.9774
+Client 6: Acc: 0.2333, AUC: 0.9740
+Client 7: Acc: 0.1833, AUC: 0.9527
+Client 8: Acc: 0.3167, AUC: 0.9743
+Client 9: Acc: 0.2833, AUC: 0.9756
+Client 10: Acc: 0.2333, AUC: 0.9781
+Client 11: Acc: 0.2167, AUC: 0.9726
+Client 12: Acc: 0.3000, AUC: 0.9690
+Client 13: Acc: 0.2000, AUC: 0.9734
+Client 14: Acc: 0.3333, AUC: 0.9770
+Client 15: Acc: 0.2167, AUC: 0.9751
+Client 16: Acc: 0.2833, AUC: 0.9731
+Client 17: Acc: 0.2333, AUC: 0.9738
+Client 18: Acc: 0.2167, AUC: 0.9739
+Client 19: Acc: 0.1333, AUC: 0.9598
+Client 0: Train loss: 6.9822
+Client 1: Train loss: 7.1451
+Client 2: Train loss: 7.0798
+Client 3: Train loss: 6.8693
+Client 4: Train loss: 7.1652
+Client 5: Train loss: 7.0621
+Client 6: Train loss: 7.0606
+Client 7: Train loss: 7.0369
+Client 8: Train loss: 7.0594
+Client 9: Train loss: 7.0590
+Client 10: Train loss: 6.9265
+Client 11: Train loss: 7.1633
+Client 12: Train loss: 7.0049
+Client 13: Train loss: 7.1144
+Client 14: Train loss: 7.0537
+Client 15: Train loss: 7.0334
+Client 16: Train loss: 7.0350
+Client 17: Train loss: 7.1033
+Client 18: Train loss: 7.0330
+Client 19: Train loss: 7.1362
+Averaged Train Loss: 7.0566
+Averaged Test Accuracy: 0.2442
+Averaged Test AUC: 0.9719
+Std Test Accuracy: 0.0478
+Std Test AUC: 0.0058
+-------------------------------------------------- Round time: 25.52s
+Selected Clients in Round 26: 20
+
+-------------Round 26-------------
+Client 0: Acc: 0.2667, AUC: 0.9679
+Client 1: Acc: 0.2333, AUC: 0.9744
+Client 2: Acc: 0.2667, AUC: 0.9712
+Client 3: Acc: 0.2333, AUC: 0.9725
+Client 4: Acc: 0.2833, AUC: 0.9720
+Client 5: Acc: 0.2667, AUC: 0.9786
+Client 6: Acc: 0.2333, AUC: 0.9731
+Client 7: Acc: 0.2167, AUC: 0.9520
+Client 8: Acc: 0.2833, AUC: 0.9756
+Client 9: Acc: 0.2333, AUC: 0.9714
+Client 10: Acc: 0.3000, AUC: 0.9762
+Client 11: Acc: 0.1667, AUC: 0.9756
+Client 12: Acc: 0.3167, AUC: 0.9688
+Client 13: Acc: 0.2667, AUC: 0.9749
+Client 14: Acc: 0.3167, AUC: 0.9784
+Client 15: Acc: 0.3000, AUC: 0.9773
+Client 16: Acc: 0.3167, AUC: 0.9752
+Client 17: Acc: 0.2500, AUC: 0.9715
+Client 18: Acc: 0.2333, AUC: 0.9708
+Client 19: Acc: 0.1167, AUC: 0.9629
+Client 0: Train loss: 6.9738
+Client 1: Train loss: 7.1627
+Client 2: Train loss: 7.0662
+Client 3: Train loss: 6.9209
+Client 4: Train loss: 7.1457
+Client 5: Train loss: 7.0569
+Client 6: Train loss: 7.0304
+Client 7: Train loss: 7.0149
+Client 8: Train loss: 7.0515
+Client 9: Train loss: 6.9956
+Client 10: Train loss: 6.9600
+Client 11: Train loss: 7.1723
+Client 12: Train loss: 6.9968
+Client 13: Train loss: 7.0806
+Client 14: Train loss: 7.0360
+Client 15: Train loss: 7.0455
+Client 16: Train loss: 7.0236
+Client 17: Train loss: 7.0583
+Client 18: Train loss: 7.0596
+Client 19: Train loss: 7.1537
+Averaged Train Loss: 7.0508
+Averaged Test Accuracy: 0.2550
+Averaged Test AUC: 0.9720
+Std Test Accuracy: 0.0492
+Std Test AUC: 0.0059
+-------------------------------------------------- Round time: 24.88s
+Selected Clients in Round 27: 20
+
+-------------Round 27-------------
+Client 0: Acc: 0.1667, AUC: 0.9681
+Client 1: Acc: 0.2000, AUC: 0.9727
+Client 2: Acc: 0.2667, AUC: 0.9725
+Client 3: Acc: 0.2500, AUC: 0.9736
+Client 4: Acc: 0.2333, AUC: 0.9712
+Client 5: Acc: 0.3333, AUC: 0.9796
+Client 6: Acc: 0.2500, AUC: 0.9714
+Client 7: Acc: 0.2000, AUC: 0.9555
+Client 8: Acc: 0.3000, AUC: 0.9764
+Client 9: Acc: 0.3167, AUC: 0.9731
+Client 10: Acc: 0.2667, AUC: 0.9788
+Client 11: Acc: 0.2500, AUC: 0.9717
+Client 12: Acc: 0.3500, AUC: 0.9698
+Client 13: Acc: 0.1833, AUC: 0.9714
+Client 14: Acc: 0.3000, AUC: 0.9777
+Client 15: Acc: 0.3167, AUC: 0.9780
+Client 16: Acc: 0.2500, AUC: 0.9749
+Client 17: Acc: 0.2833, AUC: 0.9749
+Client 18: Acc: 0.2333, AUC: 0.9711
+Client 19: Acc: 0.1667, AUC: 0.9609
+Client 0: Train loss: 6.9864
+Client 1: Train loss: 7.1619
+Client 2: Train loss: 7.0766
+Client 3: Train loss: 6.9009
+Client 4: Train loss: 7.1597
+Client 5: Train loss: 7.0155
+Client 6: Train loss: 7.0832
+Client 7: Train loss: 7.0323
+Client 8: Train loss: 7.0654
+Client 9: Train loss: 7.0051
+Client 10: Train loss: 6.9426
+Client 11: Train loss: 7.1580
+Client 12: Train loss: 6.9912
+Client 13: Train loss: 7.1168
+Client 14: Train loss: 7.0250
+Client 15: Train loss: 7.0334
+Client 16: Train loss: 6.9967
+Client 17: Train loss: 7.0436
+Client 18: Train loss: 7.0137
+Client 19: Train loss: 7.1344
+Averaged Train Loss: 7.0476
+Averaged Test Accuracy: 0.2558
+Averaged Test AUC: 0.9722
+Std Test Accuracy: 0.0528
+Std Test AUC: 0.0056
+-------------------------------------------------- Round time: 25.19s
+Selected Clients in Round 28: 20
+
+-------------Round 28-------------
+Client 0: Acc: 0.2167, AUC: 0.9698
+Client 1: Acc: 0.1667, AUC: 0.9741
+Client 2: Acc: 0.2833, AUC: 0.9738
+Client 3: Acc: 0.2833, AUC: 0.9728
+Client 4: Acc: 0.3167, AUC: 0.9730
+Client 5: Acc: 0.2833, AUC: 0.9782
+Client 6: Acc: 0.2667, AUC: 0.9728
+Client 7: Acc: 0.2000, AUC: 0.9540
+Client 8: Acc: 0.3167, AUC: 0.9773
+Client 9: Acc: 0.2667, AUC: 0.9716
+Client 10: Acc: 0.2500, AUC: 0.9774
+Client 11: Acc: 0.2500, AUC: 0.9745
+Client 12: Acc: 0.3500, AUC: 0.9689
+Client 13: Acc: 0.3333, AUC: 0.9756
+Client 14: Acc: 0.2833, AUC: 0.9782
+Client 15: Acc: 0.2333, AUC: 0.9767
+Client 16: Acc: 0.3000, AUC: 0.9702
+Client 17: Acc: 0.2333, AUC: 0.9765
+Client 18: Acc: 0.2833, AUC: 0.9691
+Client 19: Acc: 0.1500, AUC: 0.9602
+Client 0: Train loss: 6.9530
+Client 1: Train loss: 7.1273
+Client 2: Train loss: 7.1225
+Client 3: Train loss: 6.8818
+Client 4: Train loss: 7.1064
+Client 5: Train loss: 7.0364
+Client 6: Train loss: 7.0393
+Client 7: Train loss: 7.0174
+Client 8: Train loss: 7.0647
+Client 9: Train loss: 6.9886
+Client 10: Train loss: 6.9538
+Client 11: Train loss: 7.1426
+Client 12: Train loss: 6.9795
+Client 13: Train loss: 7.0628
+Client 14: Train loss: 7.0235
+Client 15: Train loss: 7.0668
+Client 16: Train loss: 7.0225
+Client 17: Train loss: 7.0389
+Client 18: Train loss: 7.0374
+Client 19: Train loss: 7.0925
+Averaged Train Loss: 7.0382
+Averaged Test Accuracy: 0.2633
+Averaged Test AUC: 0.9722
+Std Test Accuracy: 0.0510
+Std Test AUC: 0.0059
+-------------------------------------------------- Round time: 26.70s
+Selected Clients in Round 29: 20
+
+-------------Round 29-------------
+Client 0: Acc: 0.2167, AUC: 0.9724
+Client 1: Acc: 0.2167, AUC: 0.9764
+Client 2: Acc: 0.3167, AUC: 0.9742
+Client 3: Acc: 0.3000, AUC: 0.9763
+Client 4: Acc: 0.3167, AUC: 0.9719
+Client 5: Acc: 0.3000, AUC: 0.9788
+Client 6: Acc: 0.2833, AUC: 0.9750
+Client 7: Acc: 0.2333, AUC: 0.9553
+Client 8: Acc: 0.3167, AUC: 0.9760
+Client 9: Acc: 0.3667, AUC: 0.9740
+Client 10: Acc: 0.3667, AUC: 0.9792
+Client 11: Acc: 0.2667, AUC: 0.9752
+Client 12: Acc: 0.2833, AUC: 0.9662
+Client 13: Acc: 0.3167, AUC: 0.9736
+Client 14: Acc: 0.3333, AUC: 0.9779
+Client 15: Acc: 0.3167, AUC: 0.9778
+Client 16: Acc: 0.2333, AUC: 0.9704
+Client 17: Acc: 0.2500, AUC: 0.9777
+Client 18: Acc: 0.2000, AUC: 0.9701
+Client 19: Acc: 0.1667, AUC: 0.9638
+Client 0: Train loss: 6.8989
+Client 1: Train loss: 7.1305
+Client 2: Train loss: 7.0588
+Client 3: Train loss: 6.8480
+Client 4: Train loss: 7.0726
+Client 5: Train loss: 6.9870
+Client 6: Train loss: 6.9865
+Client 7: Train loss: 6.9754
+Client 8: Train loss: 6.9698
+Client 9: Train loss: 6.9254
+Client 10: Train loss: 6.9068
+Client 11: Train loss: 7.0837
+Client 12: Train loss: 7.0420
+Client 13: Train loss: 7.0989
+Client 14: Train loss: 6.9725
+Client 15: Train loss: 7.0022
+Client 16: Train loss: 7.0202
+Client 17: Train loss: 7.0578
+Client 18: Train loss: 7.0249
+Client 19: Train loss: 7.0439
+Averaged Train Loss: 7.0055
+Averaged Test Accuracy: 0.2800
+Averaged Test AUC: 0.9731
+Std Test Accuracy: 0.0539
+Std Test AUC: 0.0057
+-------------------------------------------------- Round time: 26.42s
+Selected Clients in Round 30: 20
+
+-------------Round 30-------------
+Client 0: Acc: 0.2500, AUC: 0.9726
+Client 1: Acc: 0.1500, AUC: 0.9732
+Client 2: Acc: 0.3333, AUC: 0.9743
+Client 3: Acc: 0.2167, AUC: 0.9760
+Client 4: Acc: 0.2667, AUC: 0.9738
+Client 5: Acc: 0.4000, AUC: 0.9817
+Client 6: Acc: 0.3000, AUC: 0.9747
+Client 7: Acc: 0.3000, AUC: 0.9558
+Client 8: Acc: 0.2167, AUC: 0.9752
+Client 9: Acc: 0.3167, AUC: 0.9730
+Client 10: Acc: 0.3000, AUC: 0.9791
+Client 11: Acc: 0.3167, AUC: 0.9764
+Client 12: Acc: 0.2833, AUC: 0.9677
+Client 13: Acc: 0.2333, AUC: 0.9744
+Client 14: Acc: 0.3000, AUC: 0.9755
+Client 15: Acc: 0.3000, AUC: 0.9794
+Client 16: Acc: 0.2333, AUC: 0.9753
+Client 17: Acc: 0.2500, AUC: 0.9761
+Client 18: Acc: 0.2500, AUC: 0.9720
+Client 19: Acc: 0.1833, AUC: 0.9687
+Client 0: Train loss: 6.9187
+Client 1: Train loss: 7.2108
+Client 2: Train loss: 6.9867
+Client 3: Train loss: 6.8363
+Client 4: Train loss: 7.0565
+Client 5: Train loss: 6.9731
+Client 6: Train loss: 6.9656
+Client 7: Train loss: 6.9311
+Client 8: Train loss: 6.9916
+Client 9: Train loss: 6.9687
+Client 10: Train loss: 6.8583
+Client 11: Train loss: 7.0671
+Client 12: Train loss: 6.9068
+Client 13: Train loss: 7.0369
+Client 14: Train loss: 6.9801
+Client 15: Train loss: 6.9442
+Client 16: Train loss: 6.9251
+Client 17: Train loss: 6.9653
+Client 18: Train loss: 7.0261
+Client 19: Train loss: 7.0444
+Averaged Train Loss: 6.9800
+Averaged Test Accuracy: 0.2700
+Averaged Test AUC: 0.9737
+Std Test Accuracy: 0.0554
+Std Test AUC: 0.0052
+-------------------------------------------------- Round time: 24.22s
+Selected Clients in Round 31: 20
+
+-------------Round 31-------------
+Client 0: Acc: 0.2167, AUC: 0.9697
+Client 1: Acc: 0.1833, AUC: 0.9764
+Client 2: Acc: 0.3000, AUC: 0.9734
+Client 3: Acc: 0.2500, AUC: 0.9725
+Client 4: Acc: 0.2833, AUC: 0.9735
+Client 5: Acc: 0.2667, AUC: 0.9795
+Client 6: Acc: 0.3167, AUC: 0.9773
+Client 7: Acc: 0.3500, AUC: 0.9575
+Client 8: Acc: 0.2833, AUC: 0.9777
+Client 9: Acc: 0.2833, AUC: 0.9739
+Client 10: Acc: 0.2500, AUC: 0.9789
+Client 11: Acc: 0.2667, AUC: 0.9744
+Client 12: Acc: 0.3667, AUC: 0.9686
+Client 13: Acc: 0.2667, AUC: 0.9754
+Client 14: Acc: 0.3500, AUC: 0.9766
+Client 15: Acc: 0.2500, AUC: 0.9766
+Client 16: Acc: 0.2667, AUC: 0.9732
+Client 17: Acc: 0.2500, AUC: 0.9760
+Client 18: Acc: 0.2833, AUC: 0.9709
+Client 19: Acc: 0.1833, AUC: 0.9649
+Client 0: Train loss: 6.8749
+Client 1: Train loss: 7.0646
+Client 2: Train loss: 6.9772
+Client 3: Train loss: 6.7651
+Client 4: Train loss: 7.0408
+Client 5: Train loss: 6.9578
+Client 6: Train loss: 6.9771
+Client 7: Train loss: 6.9162
+Client 8: Train loss: 6.9659
+Client 9: Train loss: 6.9105
+Client 10: Train loss: 6.8847
+Client 11: Train loss: 7.0787
+Client 12: Train loss: 6.9287
+Client 13: Train loss: 7.0155
+Client 14: Train loss: 6.9605
+Client 15: Train loss: 6.9503
+Client 16: Train loss: 6.9635
+Client 17: Train loss: 6.9491
+Client 18: Train loss: 7.0168
+Client 19: Train loss: 7.0222
+Averaged Train Loss: 6.9613
+Averaged Test Accuracy: 0.2733
+Averaged Test AUC: 0.9733
+Std Test Accuracy: 0.0476
+Std Test AUC: 0.0051
+-------------------------------------------------- Round time: 25.07s
+Selected Clients in Round 32: 20
+
+-------------Round 32-------------
+Client 0: Acc: 0.2333, AUC: 0.9715
+Client 1: Acc: 0.2500, AUC: 0.9774
+Client 2: Acc: 0.3167, AUC: 0.9737
+Client 3: Acc: 0.2500, AUC: 0.9746
+Client 4: Acc: 0.3333, AUC: 0.9714
+Client 5: Acc: 0.3000, AUC: 0.9811
+Client 6: Acc: 0.2333, AUC: 0.9774
+Client 7: Acc: 0.3167, AUC: 0.9546
+Client 8: Acc: 0.3000, AUC: 0.9762
+Client 9: Acc: 0.3167, AUC: 0.9766
+Client 10: Acc: 0.4000, AUC: 0.9798
+Client 11: Acc: 0.3167, AUC: 0.9749
+Client 12: Acc: 0.3667, AUC: 0.9691
+Client 13: Acc: 0.2000, AUC: 0.9730
+Client 14: Acc: 0.3000, AUC: 0.9765
+Client 15: Acc: 0.2500, AUC: 0.9779
+Client 16: Acc: 0.2833, AUC: 0.9768
+Client 17: Acc: 0.3000, AUC: 0.9779
+Client 18: Acc: 0.2500, AUC: 0.9698
+Client 19: Acc: 0.1833, AUC: 0.9646
+Client 0: Train loss: 6.8554
+Client 1: Train loss: 7.0423
+Client 2: Train loss: 6.9718
+Client 3: Train loss: 6.7981
+Client 4: Train loss: 7.0514
+Client 5: Train loss: 6.9349
+Client 6: Train loss: 6.9842
+Client 7: Train loss: 6.9099
+Client 8: Train loss: 6.9393
+Client 9: Train loss: 6.9210
+Client 10: Train loss: 6.8381
+Client 11: Train loss: 7.0230
+Client 12: Train loss: 6.9008
+Client 13: Train loss: 7.0357
+Client 14: Train loss: 6.9359
+Client 15: Train loss: 6.9168
+Client 16: Train loss: 6.8873
+Client 17: Train loss: 6.9520
+Client 18: Train loss: 6.9421
+Client 19: Train loss: 7.0325
+Averaged Train Loss: 6.9441
+Averaged Test Accuracy: 0.2850
+Averaged Test AUC: 0.9737
+Std Test Accuracy: 0.0524
+Std Test AUC: 0.0058
+-------------------------------------------------- Round time: 24.17s
+Selected Clients in Round 33: 20
+
+-------------Round 33-------------
+Client 0: Acc: 0.1833, AUC: 0.9688
+Client 1: Acc: 0.2333, AUC: 0.9756
+Client 2: Acc: 0.3167, AUC: 0.9730
+Client 3: Acc: 0.2500, AUC: 0.9762
+Client 4: Acc: 0.3000, AUC: 0.9725
+Client 5: Acc: 0.2833, AUC: 0.9800
+Client 6: Acc: 0.2500, AUC: 0.9744
+Client 7: Acc: 0.3167, AUC: 0.9557
+Client 8: Acc: 0.2500, AUC: 0.9771
+Client 9: Acc: 0.3167, AUC: 0.9764
+Client 10: Acc: 0.3833, AUC: 0.9793
+Client 11: Acc: 0.3333, AUC: 0.9757
+Client 12: Acc: 0.3500, AUC: 0.9685
+Client 13: Acc: 0.2667, AUC: 0.9771
+Client 14: Acc: 0.2833, AUC: 0.9763
+Client 15: Acc: 0.2167, AUC: 0.9769
+Client 16: Acc: 0.3167, AUC: 0.9751
+Client 17: Acc: 0.2833, AUC: 0.9789
+Client 18: Acc: 0.2833, AUC: 0.9717
+Client 19: Acc: 0.1500, AUC: 0.9669
+Client 0: Train loss: 6.8868
+Client 1: Train loss: 7.1066
+Client 2: Train loss: 6.9567
+Client 3: Train loss: 6.7910
+Client 4: Train loss: 7.0567
+Client 5: Train loss: 6.9011
+Client 6: Train loss: 6.9300
+Client 7: Train loss: 6.9155
+Client 8: Train loss: 6.9692
+Client 9: Train loss: 6.8872
+Client 10: Train loss: 6.8530
+Client 11: Train loss: 7.0341
+Client 12: Train loss: 6.8788
+Client 13: Train loss: 6.9748
+Client 14: Train loss: 6.9420
+Client 15: Train loss: 6.9255
+Client 16: Train loss: 6.9268
+Client 17: Train loss: 6.9212
+Client 18: Train loss: 6.9318
+Client 19: Train loss: 7.0206
+Averaged Train Loss: 6.9409
+Averaged Test Accuracy: 0.2783
+Averaged Test AUC: 0.9738
+Std Test Accuracy: 0.0545
+Std Test AUC: 0.0054
+-------------------------------------------------- Round time: 24.32s
+Selected Clients in Round 34: 20
+
+-------------Round 34-------------
+Client 0: Acc: 0.3167, AUC: 0.9740
+Client 1: Acc: 0.2167, AUC: 0.9764
+Client 2: Acc: 0.2833, AUC: 0.9745
+Client 3: Acc: 0.3333, AUC: 0.9757
+Client 4: Acc: 0.3000, AUC: 0.9714
+Client 5: Acc: 0.4167, AUC: 0.9816
+Client 6: Acc: 0.2833, AUC: 0.9782
+Client 7: Acc: 0.2833, AUC: 0.9532
+Client 8: Acc: 0.3167, AUC: 0.9781
+Client 9: Acc: 0.3000, AUC: 0.9738
+Client 10: Acc: 0.4167, AUC: 0.9792
+Client 11: Acc: 0.3000, AUC: 0.9774
+Client 12: Acc: 0.3500, AUC: 0.9683
+Client 13: Acc: 0.1667, AUC: 0.9738
+Client 14: Acc: 0.3167, AUC: 0.9780
+Client 15: Acc: 0.2833, AUC: 0.9786
+Client 16: Acc: 0.3333, AUC: 0.9780
+Client 17: Acc: 0.2333, AUC: 0.9743
+Client 18: Acc: 0.2667, AUC: 0.9719
+Client 19: Acc: 0.1000, AUC: 0.9626
+Client 0: Train loss: 6.7946
+Client 1: Train loss: 7.0118
+Client 2: Train loss: 6.9016
+Client 3: Train loss: 6.7678
+Client 4: Train loss: 6.9979
+Client 5: Train loss: 6.8761
+Client 6: Train loss: 6.9006
+Client 7: Train loss: 6.8639
+Client 8: Train loss: 6.9372
+Client 9: Train loss: 6.8907
+Client 10: Train loss: 6.7717
+Client 11: Train loss: 6.9913
+Client 12: Train loss: 6.8453
+Client 13: Train loss: 7.0363
+Client 14: Train loss: 6.9272
+Client 15: Train loss: 6.8870
+Client 16: Train loss: 6.8296
+Client 17: Train loss: 6.9146
+Client 18: Train loss: 6.9321
+Client 19: Train loss: 7.0224
+Averaged Train Loss: 6.9056
+Averaged Test Accuracy: 0.2908
+Averaged Test AUC: 0.9739
+Std Test Accuracy: 0.0716
+Std Test AUC: 0.0063
+-------------------------------------------------- Round time: 24.01s
+Selected Clients in Round 35: 20
+
+-------------Round 35-------------
+Client 0: Acc: 0.2167, AUC: 0.9725
+Client 1: Acc: 0.2500, AUC: 0.9776
+Client 2: Acc: 0.3500, AUC: 0.9744
+Client 3: Acc: 0.2333, AUC: 0.9767
+Client 4: Acc: 0.3667, AUC: 0.9742
+Client 5: Acc: 0.4167, AUC: 0.9816
+Client 6: Acc: 0.4000, AUC: 0.9770
+Client 7: Acc: 0.2833, AUC: 0.9549
+Client 8: Acc: 0.3667, AUC: 0.9779
+Client 9: Acc: 0.3167, AUC: 0.9739
+Client 10: Acc: 0.3667, AUC: 0.9799
+Client 11: Acc: 0.3167, AUC: 0.9765
+Client 12: Acc: 0.4000, AUC: 0.9675
+Client 13: Acc: 0.2500, AUC: 0.9763
+Client 14: Acc: 0.3167, AUC: 0.9781
+Client 15: Acc: 0.3500, AUC: 0.9796
+Client 16: Acc: 0.3000, AUC: 0.9783
+Client 17: Acc: 0.3167, AUC: 0.9764
+Client 18: Acc: 0.2833, AUC: 0.9734
+Client 19: Acc: 0.1833, AUC: 0.9674
+Client 0: Train loss: 6.8449
+Client 1: Train loss: 6.9794
+Client 2: Train loss: 6.9084
+Client 3: Train loss: 6.7268
+Client 4: Train loss: 6.9736
+Client 5: Train loss: 6.8398
+Client 6: Train loss: 6.8780
+Client 7: Train loss: 6.8358
+Client 8: Train loss: 6.8921
+Client 9: Train loss: 6.8880
+Client 10: Train loss: 6.7892
+Client 11: Train loss: 6.9997
+Client 12: Train loss: 6.8613
+Client 13: Train loss: 6.9590
+Client 14: Train loss: 6.8944
+Client 15: Train loss: 6.8546
+Client 16: Train loss: 6.8093
+Client 17: Train loss: 6.8910
+Client 18: Train loss: 6.8663
+Client 19: Train loss: 6.9660
+Averaged Train Loss: 6.8833
+Averaged Test Accuracy: 0.3142
+Averaged Test AUC: 0.9747
+Std Test Accuracy: 0.0631
+Std Test AUC: 0.0058
+-------------------------------------------------- Round time: 24.42s
+Selected Clients in Round 36: 20
+
+-------------Round 36-------------
+Client 0: Acc: 0.4000, AUC: 0.9745
+Client 1: Acc: 0.2500, AUC: 0.9783
+Client 2: Acc: 0.3167, AUC: 0.9735
+Client 3: Acc: 0.2833, AUC: 0.9765
+Client 4: Acc: 0.2833, AUC: 0.9713
+Client 5: Acc: 0.3833, AUC: 0.9814
+Client 6: Acc: 0.3667, AUC: 0.9788
+Client 7: Acc: 0.2833, AUC: 0.9537
+Client 8: Acc: 0.3333, AUC: 0.9782
+Client 9: Acc: 0.3333, AUC: 0.9742
+Client 10: Acc: 0.3333, AUC: 0.9797
+Client 11: Acc: 0.3000, AUC: 0.9794
+Client 12: Acc: 0.3667, AUC: 0.9675
+Client 13: Acc: 0.3500, AUC: 0.9787
+Client 14: Acc: 0.3667, AUC: 0.9783
+Client 15: Acc: 0.3167, AUC: 0.9792
+Client 16: Acc: 0.3167, AUC: 0.9775
+Client 17: Acc: 0.2333, AUC: 0.9770
+Client 18: Acc: 0.2833, AUC: 0.9728
+Client 19: Acc: 0.2167, AUC: 0.9685
+Client 0: Train loss: 6.7470
+Client 1: Train loss: 7.0113
+Client 2: Train loss: 6.8802
+Client 3: Train loss: 6.7569
+Client 4: Train loss: 6.9984
+Client 5: Train loss: 6.8512
+Client 6: Train loss: 6.8449
+Client 7: Train loss: 6.8203
+Client 8: Train loss: 6.8509
+Client 9: Train loss: 6.8705
+Client 10: Train loss: 6.7759
+Client 11: Train loss: 6.9720
+Client 12: Train loss: 6.8223
+Client 13: Train loss: 6.9595
+Client 14: Train loss: 6.9235
+Client 15: Train loss: 6.8477
+Client 16: Train loss: 6.8134
+Client 17: Train loss: 6.8928
+Client 18: Train loss: 6.8858
+Client 19: Train loss: 6.9370
+Averaged Train Loss: 6.8734
+Averaged Test Accuracy: 0.3158
+Averaged Test AUC: 0.9749
+Std Test Accuracy: 0.0484
+Std Test AUC: 0.0061
+-------------------------------------------------- Round time: 24.21s
+Selected Clients in Round 37: 20
+
+-------------Round 37-------------
+Client 0: Acc: 0.3167, AUC: 0.9732
+Client 1: Acc: 0.2667, AUC: 0.9789
+Client 2: Acc: 0.2667, AUC: 0.9738
+Client 3: Acc: 0.2333, AUC: 0.9751
+Client 4: Acc: 0.3500, AUC: 0.9727
+Client 5: Acc: 0.2500, AUC: 0.9787
+Client 6: Acc: 0.3167, AUC: 0.9768
+Client 7: Acc: 0.2167, AUC: 0.9542
+Client 8: Acc: 0.3667, AUC: 0.9779
+Client 9: Acc: 0.2500, AUC: 0.9744
+Client 10: Acc: 0.2500, AUC: 0.9784
+Client 11: Acc: 0.3167, AUC: 0.9787
+Client 12: Acc: 0.3000, AUC: 0.9668
+Client 13: Acc: 0.3333, AUC: 0.9785
+Client 14: Acc: 0.3333, AUC: 0.9777
+Client 15: Acc: 0.2333, AUC: 0.9788
+Client 16: Acc: 0.2500, AUC: 0.9772
+Client 17: Acc: 0.2833, AUC: 0.9758
+Client 18: Acc: 0.2833, AUC: 0.9740
+Client 19: Acc: 0.2333, AUC: 0.9673
+Client 0: Train loss: 6.7338
+Client 1: Train loss: 6.9973
+Client 2: Train loss: 6.8977
+Client 3: Train loss: 6.7579
+Client 4: Train loss: 6.9492
+Client 5: Train loss: 6.8658
+Client 6: Train loss: 6.8428
+Client 7: Train loss: 6.8144
+Client 8: Train loss: 6.8253
+Client 9: Train loss: 6.8426
+Client 10: Train loss: 6.7932
+Client 11: Train loss: 6.9489
+Client 12: Train loss: 6.7829
+Client 13: Train loss: 6.9377
+Client 14: Train loss: 6.8659
+Client 15: Train loss: 6.8357
+Client 16: Train loss: 6.8017
+Client 17: Train loss: 6.8691
+Client 18: Train loss: 6.8785
+Client 19: Train loss: 6.9104
+Averaged Train Loss: 6.8578
+Averaged Test Accuracy: 0.2825
+Averaged Test AUC: 0.9744
+Std Test Accuracy: 0.0430
+Std Test AUC: 0.0058
+-------------------------------------------------- Round time: 25.06s
+Selected Clients in Round 38: 20
+
+-------------Round 38-------------
+Client 0: Acc: 0.3333, AUC: 0.9707
+Client 1: Acc: 0.2500, AUC: 0.9777
+Client 2: Acc: 0.3000, AUC: 0.9746
+Client 3: Acc: 0.2167, AUC: 0.9764
+Client 4: Acc: 0.3667, AUC: 0.9718
+Client 5: Acc: 0.3000, AUC: 0.9789
+Client 6: Acc: 0.2167, AUC: 0.9757
+Client 7: Acc: 0.3000, AUC: 0.9548
+Client 8: Acc: 0.3167, AUC: 0.9769
+Client 9: Acc: 0.3000, AUC: 0.9747
+Client 10: Acc: 0.3667, AUC: 0.9814
+Client 11: Acc: 0.3333, AUC: 0.9796
+Client 12: Acc: 0.3167, AUC: 0.9682
+Client 13: Acc: 0.3333, AUC: 0.9774
+Client 14: Acc: 0.3667, AUC: 0.9792
+Client 15: Acc: 0.2833, AUC: 0.9793
+Client 16: Acc: 0.3167, AUC: 0.9788
+Client 17: Acc: 0.2667, AUC: 0.9772
+Client 18: Acc: 0.2833, AUC: 0.9728
+Client 19: Acc: 0.2333, AUC: 0.9670
+Client 0: Train loss: 6.7360
+Client 1: Train loss: 6.9716
+Client 2: Train loss: 6.8792
+Client 3: Train loss: 6.7259
+Client 4: Train loss: 6.9300
+Client 5: Train loss: 6.8432
+Client 6: Train loss: 6.8497
+Client 7: Train loss: 6.8308
+Client 8: Train loss: 6.8272
+Client 9: Train loss: 6.7985
+Client 10: Train loss: 6.7397
+Client 11: Train loss: 6.9360
+Client 12: Train loss: 6.7634
+Client 13: Train loss: 6.9257
+Client 14: Train loss: 6.8195
+Client 15: Train loss: 6.8629
+Client 16: Train loss: 6.7926
+Client 17: Train loss: 6.8902
+Client 18: Train loss: 6.8369
+Client 19: Train loss: 6.9092
+Averaged Train Loss: 6.8438
+Averaged Test Accuracy: 0.3000
+Averaged Test AUC: 0.9746
+Std Test Accuracy: 0.0447
+Std Test AUC: 0.0059
+-------------------------------------------------- Round time: 24.65s
+Selected Clients in Round 39: 20
+
+-------------Round 39-------------
+Client 0: Acc: 0.3333, AUC: 0.9718
+Client 1: Acc: 0.2000, AUC: 0.9770
+Client 2: Acc: 0.3333, AUC: 0.9731
+Client 3: Acc: 0.2667, AUC: 0.9761
+Client 4: Acc: 0.3500, AUC: 0.9731
+Client 5: Acc: 0.3167, AUC: 0.9798
+Client 6: Acc: 0.3333, AUC: 0.9772
+Client 7: Acc: 0.3500, AUC: 0.9552
+Client 8: Acc: 0.2833, AUC: 0.9789
+Client 9: Acc: 0.2833, AUC: 0.9760
+Client 10: Acc: 0.4000, AUC: 0.9806
+Client 11: Acc: 0.2667, AUC: 0.9791
+Client 12: Acc: 0.3500, AUC: 0.9688
+Client 13: Acc: 0.4500, AUC: 0.9789
+Client 14: Acc: 0.3333, AUC: 0.9791
+Client 15: Acc: 0.3500, AUC: 0.9807
+Client 16: Acc: 0.3000, AUC: 0.9788
+Client 17: Acc: 0.3167, AUC: 0.9779
+Client 18: Acc: 0.2667, AUC: 0.9724
+Client 19: Acc: 0.2167, AUC: 0.9666
+Client 0: Train loss: 6.7201
+Client 1: Train loss: 6.9864
+Client 2: Train loss: 6.8707
+Client 3: Train loss: 6.6513
+Client 4: Train loss: 6.9231
+Client 5: Train loss: 6.8152
+Client 6: Train loss: 6.8138
+Client 7: Train loss: 6.7795
+Client 8: Train loss: 6.8010
+Client 9: Train loss: 6.7660
+Client 10: Train loss: 6.7482
+Client 11: Train loss: 6.9050
+Client 12: Train loss: 6.7457
+Client 13: Train loss: 6.9237
+Client 14: Train loss: 6.8510
+Client 15: Train loss: 6.8033
+Client 16: Train loss: 6.7524
+Client 17: Train loss: 6.8108
+Client 18: Train loss: 6.8475
+Client 19: Train loss: 6.9015
+Averaged Train Loss: 6.8213
+Averaged Test Accuracy: 0.3150
+Averaged Test AUC: 0.9751
+Std Test Accuracy: 0.0565
+Std Test AUC: 0.0059
+-------------------------------------------------- Round time: 24.27s
+Selected Clients in Round 40: 20
+
+-------------Round 40-------------
+Client 0: Acc: 0.3333, AUC: 0.9721
+Client 1: Acc: 0.2333, AUC: 0.9779
+Client 2: Acc: 0.2833, AUC: 0.9755
+Client 3: Acc: 0.2667, AUC: 0.9769
+Client 4: Acc: 0.3500, AUC: 0.9733
+Client 5: Acc: 0.3000, AUC: 0.9800
+Client 6: Acc: 0.3500, AUC: 0.9790
+Client 7: Acc: 0.2500, AUC: 0.9551
+Client 8: Acc: 0.3333, AUC: 0.9785
+Client 9: Acc: 0.3167, AUC: 0.9758
+Client 10: Acc: 0.3333, AUC: 0.9801
+Client 11: Acc: 0.3333, AUC: 0.9773
+Client 12: Acc: 0.3500, AUC: 0.9683
+Client 13: Acc: 0.3667, AUC: 0.9779
+Client 14: Acc: 0.3333, AUC: 0.9788
+Client 15: Acc: 0.2333, AUC: 0.9795
+Client 16: Acc: 0.3167, AUC: 0.9785
+Client 17: Acc: 0.2833, AUC: 0.9795
+Client 18: Acc: 0.2167, AUC: 0.9717
+Client 19: Acc: 0.0833, AUC: 0.9658
+Client 0: Train loss: 6.7035
+Client 1: Train loss: 6.9451
+Client 2: Train loss: 6.8709
+Client 3: Train loss: 6.6914
+Client 4: Train loss: 6.9228
+Client 5: Train loss: 6.8096
+Client 6: Train loss: 6.8183
+Client 7: Train loss: 6.7860
+Client 8: Train loss: 6.7693
+Client 9: Train loss: 6.7857
+Client 10: Train loss: 6.7963
+Client 11: Train loss: 6.9125
+Client 12: Train loss: 6.7454
+Client 13: Train loss: 6.9148
+Client 14: Train loss: 6.8561
+Client 15: Train loss: 6.8725
+Client 16: Train loss: 6.7563
+Client 17: Train loss: 6.8464
+Client 18: Train loss: 6.8734
+Client 19: Train loss: 6.9097
+Averaged Train Loss: 6.8297
+Averaged Test Accuracy: 0.2933
+Averaged Test AUC: 0.9751
+Std Test Accuracy: 0.0649
+Std Test AUC: 0.0060
+-------------------------------------------------- Round time: 25.09s
+Selected Clients in Round 41: 20
+
+-------------Round 41-------------
+Client 0: Acc: 0.3500, AUC: 0.9734
+Client 1: Acc: 0.2000, AUC: 0.9773
+Client 2: Acc: 0.3333, AUC: 0.9766
+Client 3: Acc: 0.2500, AUC: 0.9767
+Client 4: Acc: 0.3333, AUC: 0.9748
+Client 5: Acc: 0.3333, AUC: 0.9822
+Client 6: Acc: 0.3167, AUC: 0.9785
+Client 7: Acc: 0.3167, AUC: 0.9552
+Client 8: Acc: 0.3000, AUC: 0.9789
+Client 9: Acc: 0.3167, AUC: 0.9766
+Client 10: Acc: 0.4333, AUC: 0.9800
+Client 11: Acc: 0.2833, AUC: 0.9804
+Client 12: Acc: 0.4333, AUC: 0.9692
+Client 13: Acc: 0.3000, AUC: 0.9784
+Client 14: Acc: 0.3167, AUC: 0.9775
+Client 15: Acc: 0.3333, AUC: 0.9793
+Client 16: Acc: 0.3500, AUC: 0.9787
+Client 17: Acc: 0.3333, AUC: 0.9790
+Client 18: Acc: 0.2833, AUC: 0.9716
+Client 19: Acc: 0.2167, AUC: 0.9682
+Client 0: Train loss: 6.6905
+Client 1: Train loss: 6.9630
+Client 2: Train loss: 6.8320
+Client 3: Train loss: 6.6620
+Client 4: Train loss: 6.8609
+Client 5: Train loss: 6.7270
+Client 6: Train loss: 6.7665
+Client 7: Train loss: 6.7665
+Client 8: Train loss: 6.7597
+Client 9: Train loss: 6.7980
+Client 10: Train loss: 6.7548
+Client 11: Train loss: 6.8932
+Client 12: Train loss: 6.7550
+Client 13: Train loss: 6.8843
+Client 14: Train loss: 6.8398
+Client 15: Train loss: 6.7777
+Client 16: Train loss: 6.7042
+Client 17: Train loss: 6.7883
+Client 18: Train loss: 6.8613
+Client 19: Train loss: 6.8475
+Averaged Train Loss: 6.7969
+Averaged Test Accuracy: 0.3167
+Averaged Test AUC: 0.9756
+Std Test Accuracy: 0.0555
+Std Test AUC: 0.0059
+-------------------------------------------------- Round time: 24.67s
+Selected Clients in Round 42: 20
+
+-------------Round 42-------------
+Client 0: Acc: 0.3833, AUC: 0.9741
+Client 1: Acc: 0.2333, AUC: 0.9793
+Client 2: Acc: 0.3833, AUC: 0.9749
+Client 3: Acc: 0.2167, AUC: 0.9770
+Client 4: Acc: 0.3167, AUC: 0.9749
+Client 5: Acc: 0.3333, AUC: 0.9801
+Client 6: Acc: 0.3500, AUC: 0.9783
+Client 7: Acc: 0.2667, AUC: 0.9555
+Client 8: Acc: 0.3000, AUC: 0.9790
+Client 9: Acc: 0.3000, AUC: 0.9761
+Client 10: Acc: 0.4167, AUC: 0.9812
+Client 11: Acc: 0.3167, AUC: 0.9790
+Client 12: Acc: 0.3500, AUC: 0.9677
+Client 13: Acc: 0.4167, AUC: 0.9779
+Client 14: Acc: 0.3500, AUC: 0.9777
+Client 15: Acc: 0.3333, AUC: 0.9814
+Client 16: Acc: 0.2833, AUC: 0.9778
+Client 17: Acc: 0.3333, AUC: 0.9796
+Client 18: Acc: 0.3000, AUC: 0.9721
+Client 19: Acc: 0.2167, AUC: 0.9681
+Client 0: Train loss: 6.6525
+Client 1: Train loss: 6.9098
+Client 2: Train loss: 6.7827
+Client 3: Train loss: 6.6564
+Client 4: Train loss: 6.8749
+Client 5: Train loss: 6.7641
+Client 6: Train loss: 6.7890
+Client 7: Train loss: 6.7331
+Client 8: Train loss: 6.7710
+Client 9: Train loss: 6.7635
+Client 10: Train loss: 6.7452
+Client 11: Train loss: 6.9022
+Client 12: Train loss: 6.7494
+Client 13: Train loss: 6.8645
+Client 14: Train loss: 6.8314
+Client 15: Train loss: 6.7412
+Client 16: Train loss: 6.7148
+Client 17: Train loss: 6.7862
+Client 18: Train loss: 6.8105
+Client 19: Train loss: 6.8205
+Averaged Train Loss: 6.7834
+Averaged Test Accuracy: 0.3200
+Averaged Test AUC: 0.9756
+Std Test Accuracy: 0.0567
+Std Test AUC: 0.0059
+-------------------------------------------------- Round time: 26.66s
+Selected Clients in Round 43: 20
+
+-------------Round 43-------------
+Client 0: Acc: 0.3000, AUC: 0.9723
+Client 1: Acc: 0.2833, AUC: 0.9775
+Client 2: Acc: 0.3500, AUC: 0.9742
+Client 3: Acc: 0.2667, AUC: 0.9766
+Client 4: Acc: 0.3500, AUC: 0.9741
+Client 5: Acc: 0.3000, AUC: 0.9803
+Client 6: Acc: 0.2833, AUC: 0.9786
+Client 7: Acc: 0.3000, AUC: 0.9545
+Client 8: Acc: 0.2833, AUC: 0.9784
+Client 9: Acc: 0.2833, AUC: 0.9760
+Client 10: Acc: 0.4000, AUC: 0.9796
+Client 11: Acc: 0.3833, AUC: 0.9793
+Client 12: Acc: 0.2500, AUC: 0.9667
+Client 13: Acc: 0.4000, AUC: 0.9785
+Client 14: Acc: 0.3333, AUC: 0.9782
+Client 15: Acc: 0.3333, AUC: 0.9800
+Client 16: Acc: 0.3167, AUC: 0.9788
+Client 17: Acc: 0.3000, AUC: 0.9802
+Client 18: Acc: 0.2833, AUC: 0.9730
+Client 19: Acc: 0.2333, AUC: 0.9688
+Client 0: Train loss: 6.6719
+Client 1: Train loss: 6.9110
+Client 2: Train loss: 6.7802
+Client 3: Train loss: 6.6498
+Client 4: Train loss: 6.8525
+Client 5: Train loss: 6.7460
+Client 6: Train loss: 6.7648
+Client 7: Train loss: 6.6999
+Client 8: Train loss: 6.7518
+Client 9: Train loss: 6.7369
+Client 10: Train loss: 6.7385
+Client 11: Train loss: 6.8531
+Client 12: Train loss: 6.6847
+Client 13: Train loss: 6.8807
+Client 14: Train loss: 6.8203
+Client 15: Train loss: 6.7312
+Client 16: Train loss: 6.7099
+Client 17: Train loss: 6.7672
+Client 18: Train loss: 6.7881
+Client 19: Train loss: 6.8101
+Averaged Train Loss: 6.7677
+Averaged Test Accuracy: 0.3117
+Averaged Test AUC: 0.9753
+Std Test Accuracy: 0.0454
+Std Test AUC: 0.0060
+-------------------------------------------------- Round time: 26.73s
+Selected Clients in Round 44: 20
+
+-------------Round 44-------------
+Client 0: Acc: 0.3167, AUC: 0.9734
+Client 1: Acc: 0.1833, AUC: 0.9780
+Client 2: Acc: 0.3333, AUC: 0.9756
+Client 3: Acc: 0.1833, AUC: 0.9772
+Client 4: Acc: 0.2833, AUC: 0.9727
+Client 5: Acc: 0.2833, AUC: 0.9802
+Client 6: Acc: 0.3167, AUC: 0.9775
+Client 7: Acc: 0.2833, AUC: 0.9535
+Client 8: Acc: 0.3667, AUC: 0.9787
+Client 9: Acc: 0.2833, AUC: 0.9764
+Client 10: Acc: 0.3500, AUC: 0.9774
+Client 11: Acc: 0.2833, AUC: 0.9782
+Client 12: Acc: 0.3333, AUC: 0.9679
+Client 13: Acc: 0.3167, AUC: 0.9777
+Client 14: Acc: 0.3667, AUC: 0.9803
+Client 15: Acc: 0.2667, AUC: 0.9802
+Client 16: Acc: 0.3000, AUC: 0.9792
+Client 17: Acc: 0.3500, AUC: 0.9792
+Client 18: Acc: 0.2500, AUC: 0.9732
+Client 19: Acc: 0.2000, AUC: 0.9664
+Client 0: Train loss: 6.6264
+Client 1: Train loss: 6.9055
+Client 2: Train loss: 6.7787
+Client 3: Train loss: 6.6369
+Client 4: Train loss: 6.8664
+Client 5: Train loss: 6.6746
+Client 6: Train loss: 6.7478
+Client 7: Train loss: 6.6910
+Client 8: Train loss: 6.7562
+Client 9: Train loss: 6.7279
+Client 10: Train loss: 6.7914
+Client 11: Train loss: 6.8857
+Client 12: Train loss: 6.6359
+Client 13: Train loss: 6.8388
+Client 14: Train loss: 6.7726
+Client 15: Train loss: 6.7260
+Client 16: Train loss: 6.6818
+Client 17: Train loss: 6.7570
+Client 18: Train loss: 6.7738
+Client 19: Train loss: 6.7992
+Averaged Train Loss: 6.7539
+Averaged Test Accuracy: 0.2925
+Averaged Test AUC: 0.9752
+Std Test Accuracy: 0.0539
+Std Test AUC: 0.0062
+-------------------------------------------------- Round time: 25.88s
+Selected Clients in Round 45: 20
+
+-------------Round 45-------------
+Client 0: Acc: 0.3167, AUC: 0.9734
+Client 1: Acc: 0.2000, AUC: 0.9776
+Client 2: Acc: 0.3000, AUC: 0.9755
+Client 3: Acc: 0.2833, AUC: 0.9798
+Client 4: Acc: 0.3333, AUC: 0.9752
+Client 5: Acc: 0.3333, AUC: 0.9808
+Client 6: Acc: 0.4000, AUC: 0.9802
+Client 7: Acc: 0.2833, AUC: 0.9540
+Client 8: Acc: 0.3667, AUC: 0.9795
+Client 9: Acc: 0.3333, AUC: 0.9766
+Client 10: Acc: 0.3167, AUC: 0.9802
+Client 11: Acc: 0.3833, AUC: 0.9790
+Client 12: Acc: 0.4000, AUC: 0.9688
+Client 13: Acc: 0.4333, AUC: 0.9799
+Client 14: Acc: 0.3333, AUC: 0.9797
+Client 15: Acc: 0.3667, AUC: 0.9813
+Client 16: Acc: 0.3500, AUC: 0.9808
+Client 17: Acc: 0.2500, AUC: 0.9796
+Client 18: Acc: 0.3500, AUC: 0.9747
+Client 19: Acc: 0.1833, AUC: 0.9671
+Client 0: Train loss: 6.6311
+Client 1: Train loss: 6.8857
+Client 2: Train loss: 6.7455
+Client 3: Train loss: 6.6573
+Client 4: Train loss: 6.8223
+Client 5: Train loss: 6.7049
+Client 6: Train loss: 6.7006
+Client 7: Train loss: 6.6411
+Client 8: Train loss: 6.7051
+Client 9: Train loss: 6.7323
+Client 10: Train loss: 6.7468
+Client 11: Train loss: 6.8588
+Client 12: Train loss: 6.6167
+Client 13: Train loss: 6.8295
+Client 14: Train loss: 6.7491
+Client 15: Train loss: 6.7458
+Client 16: Train loss: 6.6645
+Client 17: Train loss: 6.7633
+Client 18: Train loss: 6.7506
+Client 19: Train loss: 6.7899
+Averaged Train Loss: 6.7373
+Averaged Test Accuracy: 0.3258
+Averaged Test AUC: 0.9762
+Std Test Accuracy: 0.0620
+Std Test AUC: 0.0064
+-------------------------------------------------- Round time: 24.64s
+Selected Clients in Round 46: 20
+
+-------------Round 46-------------
+Client 0: Acc: 0.3333, AUC: 0.9732
+Client 1: Acc: 0.1833, AUC: 0.9780
+Client 2: Acc: 0.3500, AUC: 0.9743
+Client 3: Acc: 0.2667, AUC: 0.9769
+Client 4: Acc: 0.3667, AUC: 0.9755
+Client 5: Acc: 0.3167, AUC: 0.9806
+Client 6: Acc: 0.3167, AUC: 0.9798
+Client 7: Acc: 0.2667, AUC: 0.9532
+Client 8: Acc: 0.3167, AUC: 0.9801
+Client 9: Acc: 0.3333, AUC: 0.9767
+Client 10: Acc: 0.3667, AUC: 0.9814
+Client 11: Acc: 0.3667, AUC: 0.9814
+Client 12: Acc: 0.3667, AUC: 0.9674
+Client 13: Acc: 0.4500, AUC: 0.9795
+Client 14: Acc: 0.3500, AUC: 0.9794
+Client 15: Acc: 0.3333, AUC: 0.9817
+Client 16: Acc: 0.3167, AUC: 0.9799
+Client 17: Acc: 0.2833, AUC: 0.9784
+Client 18: Acc: 0.2500, AUC: 0.9751
+Client 19: Acc: 0.2500, AUC: 0.9675
+Client 0: Train loss: 6.5846
+Client 1: Train loss: 6.8971
+Client 2: Train loss: 6.7497
+Client 3: Train loss: 6.5779
+Client 4: Train loss: 6.7912
+Client 5: Train loss: 6.6973
+Client 6: Train loss: 6.7073
+Client 7: Train loss: 6.6512
+Client 8: Train loss: 6.6741
+Client 9: Train loss: 6.6617
+Client 10: Train loss: 6.6671
+Client 11: Train loss: 6.8074
+Client 12: Train loss: 6.6135
+Client 13: Train loss: 6.8041
+Client 14: Train loss: 6.7671
+Client 15: Train loss: 6.6738
+Client 16: Train loss: 6.6379
+Client 17: Train loss: 6.7347
+Client 18: Train loss: 6.7301
+Client 19: Train loss: 6.7540
+Averaged Train Loss: 6.7093
+Averaged Test Accuracy: 0.3192
+Averaged Test AUC: 0.9760
+Std Test Accuracy: 0.0563
+Std Test AUC: 0.0066
+-------------------------------------------------- Round time: 24.26s
+Selected Clients in Round 47: 20
+
+-------------Round 47-------------
+Client 0: Acc: 0.3500, AUC: 0.9727
+Client 1: Acc: 0.2333, AUC: 0.9796
+Client 2: Acc: 0.3500, AUC: 0.9752
+Client 3: Acc: 0.2500, AUC: 0.9774
+Client 4: Acc: 0.3667, AUC: 0.9746
+Client 5: Acc: 0.3333, AUC: 0.9801
+Client 6: Acc: 0.3000, AUC: 0.9786
+Client 7: Acc: 0.3000, AUC: 0.9533
+Client 8: Acc: 0.3667, AUC: 0.9801
+Client 9: Acc: 0.3167, AUC: 0.9763
+Client 10: Acc: 0.3000, AUC: 0.9805
+Client 11: Acc: 0.3167, AUC: 0.9803
+Client 12: Acc: 0.3167, AUC: 0.9673
+Client 13: Acc: 0.4333, AUC: 0.9804
+Client 14: Acc: 0.3500, AUC: 0.9778
+Client 15: Acc: 0.3500, AUC: 0.9825
+Client 16: Acc: 0.3333, AUC: 0.9795
+Client 17: Acc: 0.2333, AUC: 0.9783
+Client 18: Acc: 0.2500, AUC: 0.9735
+Client 19: Acc: 0.2667, AUC: 0.9688
+Client 0: Train loss: 6.5714
+Client 1: Train loss: 6.8520
+Client 2: Train loss: 6.7374
+Client 3: Train loss: 6.5893
+Client 4: Train loss: 6.8223
+Client 5: Train loss: 6.6773
+Client 6: Train loss: 6.7356
+Client 7: Train loss: 6.6300
+Client 8: Train loss: 6.6861
+Client 9: Train loss: 6.6869
+Client 10: Train loss: 6.6620
+Client 11: Train loss: 6.7912
+Client 12: Train loss: 6.5787
+Client 13: Train loss: 6.7903
+Client 14: Train loss: 6.7369
+Client 15: Train loss: 6.6928
+Client 16: Train loss: 6.6169
+Client 17: Train loss: 6.7173
+Client 18: Train loss: 6.7273
+Client 19: Train loss: 6.7506
+Averaged Train Loss: 6.7029
+Averaged Test Accuracy: 0.3158
+Averaged Test AUC: 0.9758
+Std Test Accuracy: 0.0499
+Std Test AUC: 0.0065
+-------------------------------------------------- Round time: 23.88s
+Selected Clients in Round 48: 20
+
+-------------Round 48-------------
+Client 0: Acc: 0.3167, AUC: 0.9746
+Client 1: Acc: 0.2500, AUC: 0.9797
+Client 2: Acc: 0.3167, AUC: 0.9766
+Client 3: Acc: 0.3167, AUC: 0.9794
+Client 4: Acc: 0.3833, AUC: 0.9733
+Client 5: Acc: 0.3167, AUC: 0.9804
+Client 6: Acc: 0.3833, AUC: 0.9790
+Client 7: Acc: 0.2667, AUC: 0.9541
+Client 8: Acc: 0.3667, AUC: 0.9807
+Client 9: Acc: 0.3500, AUC: 0.9764
+Client 10: Acc: 0.4500, AUC: 0.9818
+Client 11: Acc: 0.3500, AUC: 0.9802
+Client 12: Acc: 0.4000, AUC: 0.9681
+Client 13: Acc: 0.3333, AUC: 0.9796
+Client 14: Acc: 0.3000, AUC: 0.9770
+Client 15: Acc: 0.4000, AUC: 0.9823
+Client 16: Acc: 0.2833, AUC: 0.9794
+Client 17: Acc: 0.2667, AUC: 0.9764
+Client 18: Acc: 0.2333, AUC: 0.9734
+Client 19: Acc: 0.2333, AUC: 0.9695
+Client 0: Train loss: 6.5767
+Client 1: Train loss: 6.8241
+Client 2: Train loss: 6.7076
+Client 3: Train loss: 6.5782
+Client 4: Train loss: 6.7961
+Client 5: Train loss: 6.6991
+Client 6: Train loss: 6.6771
+Client 7: Train loss: 6.5846
+Client 8: Train loss: 6.6810
+Client 9: Train loss: 6.6794
+Client 10: Train loss: 6.6187
+Client 11: Train loss: 6.7694
+Client 12: Train loss: 6.5643
+Client 13: Train loss: 6.7853
+Client 14: Train loss: 6.7622
+Client 15: Train loss: 6.7094
+Client 16: Train loss: 6.6067
+Client 17: Train loss: 6.7027
+Client 18: Train loss: 6.7204
+Client 19: Train loss: 6.7373
+Averaged Train Loss: 6.6893
+Averaged Test Accuracy: 0.3258
+Averaged Test AUC: 0.9761
+Std Test Accuracy: 0.0586
+Std Test AUC: 0.0063
+-------------------------------------------------- Round time: 23.58s
+Selected Clients in Round 49: 20
+
+-------------Round 49-------------
+Client 0: Acc: 0.3500, AUC: 0.9728
+Client 1: Acc: 0.2333, AUC: 0.9795
+Client 2: Acc: 0.3000, AUC: 0.9765
+Client 3: Acc: 0.3167, AUC: 0.9796
+Client 4: Acc: 0.3500, AUC: 0.9740
+Client 5: Acc: 0.3833, AUC: 0.9816
+Client 6: Acc: 0.3000, AUC: 0.9786
+Client 7: Acc: 0.2667, AUC: 0.9540
+Client 8: Acc: 0.3833, AUC: 0.9789
+Client 9: Acc: 0.2833, AUC: 0.9769
+Client 10: Acc: 0.4500, AUC: 0.9819
+Client 11: Acc: 0.3833, AUC: 0.9802
+Client 12: Acc: 0.2667, AUC: 0.9671
+Client 13: Acc: 0.4500, AUC: 0.9794
+Client 14: Acc: 0.3500, AUC: 0.9786
+Client 15: Acc: 0.3833, AUC: 0.9828
+Client 16: Acc: 0.3000, AUC: 0.9788
+Client 17: Acc: 0.3833, AUC: 0.9785
+Client 18: Acc: 0.2667, AUC: 0.9717
+Client 19: Acc: 0.2667, AUC: 0.9712
+Client 0: Train loss: 6.5145
+Client 1: Train loss: 6.7957
+Client 2: Train loss: 6.7064
+Client 3: Train loss: 6.5764
+Client 4: Train loss: 6.7787
+Client 5: Train loss: 6.6353
+Client 6: Train loss: 6.6594
+Client 7: Train loss: 6.5826
+Client 8: Train loss: 6.6826
+Client 9: Train loss: 6.6671
+Client 10: Train loss: 6.6634
+Client 11: Train loss: 6.7728
+Client 12: Train loss: 6.5464
+Client 13: Train loss: 6.7794
+Client 14: Train loss: 6.7307
+Client 15: Train loss: 6.6767
+Client 16: Train loss: 6.6102
+Client 17: Train loss: 6.6267
+Client 18: Train loss: 6.7066
+Client 19: Train loss: 6.7363
+Averaged Train Loss: 6.6727
+Averaged Test Accuracy: 0.3333
+Averaged Test AUC: 0.9761
+Std Test Accuracy: 0.0610
+Std Test AUC: 0.0064
+-------------------------------------------------- Round time: 23.94s
+Selected Clients in Round 50: 20
+
+-------------Round 50-------------
+Client 0: Acc: 0.3000, AUC: 0.9744
+Client 1: Acc: 0.2667, AUC: 0.9796
+Client 2: Acc: 0.3667, AUC: 0.9758
+Client 3: Acc: 0.2667, AUC: 0.9772
+Client 4: Acc: 0.3333, AUC: 0.9755
+Client 5: Acc: 0.3000, AUC: 0.9791
+Client 6: Acc: 0.2500, AUC: 0.9784
+Client 7: Acc: 0.2500, AUC: 0.9540
+Client 8: Acc: 0.3167, AUC: 0.9796
+Client 9: Acc: 0.2833, AUC: 0.9779
+Client 10: Acc: 0.3333, AUC: 0.9815
+Client 11: Acc: 0.3167, AUC: 0.9791
+Client 12: Acc: 0.3167, AUC: 0.9685
+Client 13: Acc: 0.2833, AUC: 0.9768
+Client 14: Acc: 0.3667, AUC: 0.9795
+Client 15: Acc: 0.3667, AUC: 0.9830
+Client 16: Acc: 0.2833, AUC: 0.9803
+Client 17: Acc: 0.3167, AUC: 0.9811
+Client 18: Acc: 0.2833, AUC: 0.9741
+Client 19: Acc: 0.2667, AUC: 0.9695
+Client 0: Train loss: 6.5133
+Client 1: Train loss: 6.7963
+Client 2: Train loss: 6.6814
+Client 3: Train loss: 6.5196
+Client 4: Train loss: 6.7970
+Client 5: Train loss: 6.6397
+Client 6: Train loss: 6.6411
+Client 7: Train loss: 6.5578
+Client 8: Train loss: 6.6584
+Client 9: Train loss: 6.6496
+Client 10: Train loss: 6.6432
+Client 11: Train loss: 6.8236
+Client 12: Train loss: 6.5218
+Client 13: Train loss: 6.7819
+Client 14: Train loss: 6.6964
+Client 15: Train loss: 6.7022
+Client 16: Train loss: 6.5735
+Client 17: Train loss: 6.6386
+Client 18: Train loss: 6.6715
+Client 19: Train loss: 6.6931
+Averaged Train Loss: 6.6602
+Averaged Test Accuracy: 0.3033
+Averaged Test AUC: 0.9762
+Std Test Accuracy: 0.0360
+Std Test AUC: 0.0063
+-------------------------------------------------- Round time: 23.42s
+Selected Clients in Round 51: 20
+
+-------------Round 51-------------
+Client 0: Acc: 0.3833, AUC: 0.9752
+Client 1: Acc: 0.2167, AUC: 0.9790
+Client 2: Acc: 0.4000, AUC: 0.9758
+Client 3: Acc: 0.3167, AUC: 0.9802
+Client 4: Acc: 0.3333, AUC: 0.9745
+Client 5: Acc: 0.4000, AUC: 0.9823
+Client 6: Acc: 0.4000, AUC: 0.9802
+Client 7: Acc: 0.3333, AUC: 0.9536
+Client 8: Acc: 0.3333, AUC: 0.9791
+Client 9: Acc: 0.3167, AUC: 0.9778
+Client 10: Acc: 0.4333, AUC: 0.9819
+Client 11: Acc: 0.3667, AUC: 0.9803
+Client 12: Acc: 0.3833, AUC: 0.9687
+Client 13: Acc: 0.3833, AUC: 0.9789
+Client 14: Acc: 0.4000, AUC: 0.9791
+Client 15: Acc: 0.4167, AUC: 0.9828
+Client 16: Acc: 0.2833, AUC: 0.9796
+Client 17: Acc: 0.3167, AUC: 0.9791
+Client 18: Acc: 0.2333, AUC: 0.9739
+Client 19: Acc: 0.2667, AUC: 0.9699
+Client 0: Train loss: 6.4817
+Client 1: Train loss: 6.7787
+Client 2: Train loss: 6.6776
+Client 3: Train loss: 6.5170
+Client 4: Train loss: 6.7596
+Client 5: Train loss: 6.5821
+Client 6: Train loss: 6.6540
+Client 7: Train loss: 6.5560
+Client 8: Train loss: 6.6254
+Client 9: Train loss: 6.6277
+Client 10: Train loss: 6.5837
+Client 11: Train loss: 6.7568
+Client 12: Train loss: 6.4913
+Client 13: Train loss: 6.7561
+Client 14: Train loss: 6.6769
+Client 15: Train loss: 6.6619
+Client 16: Train loss: 6.5490
+Client 17: Train loss: 6.6196
+Client 18: Train loss: 6.6629
+Client 19: Train loss: 6.6593
+Averaged Train Loss: 6.6340
+Averaged Test Accuracy: 0.3458
+Averaged Test AUC: 0.9766
+Std Test Accuracy: 0.0598
+Std Test AUC: 0.0064
+-------------------------------------------------- Round time: 23.10s
+Selected Clients in Round 52: 20
+
+-------------Round 52-------------
+Client 0: Acc: 0.4000, AUC: 0.9758
+Client 1: Acc: 0.2667, AUC: 0.9785
+Client 2: Acc: 0.3500, AUC: 0.9753
+Client 3: Acc: 0.2333, AUC: 0.9789
+Client 4: Acc: 0.3500, AUC: 0.9754
+Client 5: Acc: 0.3167, AUC: 0.9801
+Client 6: Acc: 0.2833, AUC: 0.9814
+Client 7: Acc: 0.3667, AUC: 0.9536
+Client 8: Acc: 0.2833, AUC: 0.9797
+Client 9: Acc: 0.3333, AUC: 0.9783
+Client 10: Acc: 0.3333, AUC: 0.9820
+Client 11: Acc: 0.3667, AUC: 0.9795
+Client 12: Acc: 0.4000, AUC: 0.9684
+Client 13: Acc: 0.3833, AUC: 0.9777
+Client 14: Acc: 0.3667, AUC: 0.9790
+Client 15: Acc: 0.3667, AUC: 0.9831
+Client 16: Acc: 0.2833, AUC: 0.9786
+Client 17: Acc: 0.3667, AUC: 0.9795
+Client 18: Acc: 0.2667, AUC: 0.9730
+Client 19: Acc: 0.2500, AUC: 0.9677
+Client 0: Train loss: 6.4971
+Client 1: Train loss: 6.8241
+Client 2: Train loss: 6.6717
+Client 3: Train loss: 6.5284
+Client 4: Train loss: 6.7557
+Client 5: Train loss: 6.5840
+Client 6: Train loss: 6.6679
+Client 7: Train loss: 6.5389
+Client 8: Train loss: 6.6872
+Client 9: Train loss: 6.5759
+Client 10: Train loss: 6.6446
+Client 11: Train loss: 6.7312
+Client 12: Train loss: 6.5705
+Client 13: Train loss: 6.7542
+Client 14: Train loss: 6.6853
+Client 15: Train loss: 6.6121
+Client 16: Train loss: 6.6112
+Client 17: Train loss: 6.6326
+Client 18: Train loss: 6.6448
+Client 19: Train loss: 6.6793
+Averaged Train Loss: 6.6450
+Averaged Test Accuracy: 0.3283
+Averaged Test AUC: 0.9763
+Std Test Accuracy: 0.0503
+Std Test AUC: 0.0065
+-------------------------------------------------- Round time: 23.01s
+Selected Clients in Round 53: 20
+
+-------------Round 53-------------
+Client 0: Acc: 0.3833, AUC: 0.9751
+Client 1: Acc: 0.2167, AUC: 0.9777
+Client 2: Acc: 0.3000, AUC: 0.9778
+Client 3: Acc: 0.3333, AUC: 0.9812
+Client 4: Acc: 0.3167, AUC: 0.9751
+Client 5: Acc: 0.3833, AUC: 0.9808
+Client 6: Acc: 0.3833, AUC: 0.9807
+Client 7: Acc: 0.3000, AUC: 0.9538
+Client 8: Acc: 0.3833, AUC: 0.9799
+Client 9: Acc: 0.3167, AUC: 0.9792
+Client 10: Acc: 0.4500, AUC: 0.9821
+Client 11: Acc: 0.3667, AUC: 0.9805
+Client 12: Acc: 0.3500, AUC: 0.9685
+Client 13: Acc: 0.3500, AUC: 0.9789
+Client 14: Acc: 0.3667, AUC: 0.9788
+Client 15: Acc: 0.4500, AUC: 0.9831
+Client 16: Acc: 0.2833, AUC: 0.9815
+Client 17: Acc: 0.3333, AUC: 0.9792
+Client 18: Acc: 0.3000, AUC: 0.9745
+Client 19: Acc: 0.3333, AUC: 0.9704
+Client 0: Train loss: 6.4778
+Client 1: Train loss: 6.7727
+Client 2: Train loss: 6.6440
+Client 3: Train loss: 6.4929
+Client 4: Train loss: 6.7348
+Client 5: Train loss: 6.5603
+Client 6: Train loss: 6.6054
+Client 7: Train loss: 6.4860
+Client 8: Train loss: 6.6158
+Client 9: Train loss: 6.6018
+Client 10: Train loss: 6.5537
+Client 11: Train loss: 6.7253
+Client 12: Train loss: 6.4477
+Client 13: Train loss: 6.7278
+Client 14: Train loss: 6.6813
+Client 15: Train loss: 6.6155
+Client 16: Train loss: 6.5320
+Client 17: Train loss: 6.6071
+Client 18: Train loss: 6.6301
+Client 19: Train loss: 6.6433
+Averaged Train Loss: 6.6080
+Averaged Test Accuracy: 0.3450
+Averaged Test AUC: 0.9769
+Std Test Accuracy: 0.0535
+Std Test AUC: 0.0065
+-------------------------------------------------- Round time: 23.34s
+Selected Clients in Round 54: 20
+
+-------------Round 54-------------
+Client 0: Acc: 0.3500, AUC: 0.9745
+Client 1: Acc: 0.2667, AUC: 0.9787
+Client 2: Acc: 0.3167, AUC: 0.9761
+Client 3: Acc: 0.3333, AUC: 0.9814
+Client 4: Acc: 0.3667, AUC: 0.9747
+Client 5: Acc: 0.4333, AUC: 0.9821
+Client 6: Acc: 0.3000, AUC: 0.9805
+Client 7: Acc: 0.3167, AUC: 0.9530
+Client 8: Acc: 0.3667, AUC: 0.9795
+Client 9: Acc: 0.3167, AUC: 0.9782
+Client 10: Acc: 0.4500, AUC: 0.9820
+Client 11: Acc: 0.3833, AUC: 0.9804
+Client 12: Acc: 0.3500, AUC: 0.9684
+Client 13: Acc: 0.3667, AUC: 0.9790
+Client 14: Acc: 0.3833, AUC: 0.9783
+Client 15: Acc: 0.4500, AUC: 0.9832
+Client 16: Acc: 0.2833, AUC: 0.9816
+Client 17: Acc: 0.3500, AUC: 0.9788
+Client 18: Acc: 0.2667, AUC: 0.9747
+Client 19: Acc: 0.3000, AUC: 0.9712
+Client 0: Train loss: 6.4698
+Client 1: Train loss: 6.7501
+Client 2: Train loss: 6.6464
+Client 3: Train loss: 6.4468
+Client 4: Train loss: 6.7148
+Client 5: Train loss: 6.5675
+Client 6: Train loss: 6.6307
+Client 7: Train loss: 6.5135
+Client 8: Train loss: 6.6040
+Client 9: Train loss: 6.5818
+Client 10: Train loss: 6.5365
+Client 11: Train loss: 6.7077
+Client 12: Train loss: 6.4540
+Client 13: Train loss: 6.6780
+Client 14: Train loss: 6.6682
+Client 15: Train loss: 6.5767
+Client 16: Train loss: 6.5037
+Client 17: Train loss: 6.5897
+Client 18: Train loss: 6.6106
+Client 19: Train loss: 6.6313
+Averaged Train Loss: 6.5943
+Averaged Test Accuracy: 0.3475
+Averaged Test AUC: 0.9768
+Std Test Accuracy: 0.0533
+Std Test AUC: 0.0066
+-------------------------------------------------- Round time: 25.04s
+Selected Clients in Round 55: 20
+
+-------------Round 55-------------
+Client 0: Acc: 0.3833, AUC: 0.9751
+Client 1: Acc: 0.2500, AUC: 0.9799
+Client 2: Acc: 0.3333, AUC: 0.9765
+Client 3: Acc: 0.3333, AUC: 0.9811
+Client 4: Acc: 0.3667, AUC: 0.9756
+Client 5: Acc: 0.4000, AUC: 0.9814
+Client 6: Acc: 0.2500, AUC: 0.9810
+Client 7: Acc: 0.2667, AUC: 0.9535
+Client 8: Acc: 0.4000, AUC: 0.9798
+Client 9: Acc: 0.3833, AUC: 0.9785
+Client 10: Acc: 0.4500, AUC: 0.9825
+Client 11: Acc: 0.3167, AUC: 0.9797
+Client 12: Acc: 0.4167, AUC: 0.9689
+Client 13: Acc: 0.3833, AUC: 0.9787
+Client 14: Acc: 0.4000, AUC: 0.9791
+Client 15: Acc: 0.4333, AUC: 0.9834
+Client 16: Acc: 0.3333, AUC: 0.9811
+Client 17: Acc: 0.4000, AUC: 0.9793
+Client 18: Acc: 0.2833, AUC: 0.9730
+Client 19: Acc: 0.2667, AUC: 0.9707
+Client 0: Train loss: 6.4286
+Client 1: Train loss: 6.7424
+Client 2: Train loss: 6.6219
+Client 3: Train loss: 6.4723
+Client 4: Train loss: 6.6899
+Client 5: Train loss: 6.5074
+Client 6: Train loss: 6.5815
+Client 7: Train loss: 6.4526
+Client 8: Train loss: 6.6012
+Client 9: Train loss: 6.5216
+Client 10: Train loss: 6.5286
+Client 11: Train loss: 6.7042
+Client 12: Train loss: 6.4485
+Client 13: Train loss: 6.7033
+Client 14: Train loss: 6.6526
+Client 15: Train loss: 6.6061
+Client 16: Train loss: 6.4977
+Client 17: Train loss: 6.5786
+Client 18: Train loss: 6.6188
+Client 19: Train loss: 6.6291
+Averaged Train Loss: 6.5796
+Averaged Test Accuracy: 0.3525
+Averaged Test AUC: 0.9769
+Std Test Accuracy: 0.0613
+Std Test AUC: 0.0065
+-------------------------------------------------- Round time: 35.46s
+Selected Clients in Round 56: 20
+
+-------------Round 56-------------
+Client 0: Acc: 0.3167, AUC: 0.9746
+Client 1: Acc: 0.2667, AUC: 0.9796
+Client 2: Acc: 0.3333, AUC: 0.9765
+Client 3: Acc: 0.3333, AUC: 0.9813
+Client 4: Acc: 0.3833, AUC: 0.9760
+Client 5: Acc: 0.3833, AUC: 0.9816
+Client 6: Acc: 0.2667, AUC: 0.9790
+Client 7: Acc: 0.3167, AUC: 0.9528
+Client 8: Acc: 0.3833, AUC: 0.9801
+Client 9: Acc: 0.3500, AUC: 0.9789
+Client 10: Acc: 0.4167, AUC: 0.9814
+Client 11: Acc: 0.4000, AUC: 0.9809
+Client 12: Acc: 0.3500, AUC: 0.9684
+Client 13: Acc: 0.3667, AUC: 0.9790
+Client 14: Acc: 0.4000, AUC: 0.9788
+Client 15: Acc: 0.4333, AUC: 0.9829
+Client 16: Acc: 0.3167, AUC: 0.9813
+Client 17: Acc: 0.3500, AUC: 0.9798
+Client 18: Acc: 0.2500, AUC: 0.9724
+Client 19: Acc: 0.3000, AUC: 0.9707
+Client 0: Train loss: 6.4260
+Client 1: Train loss: 6.7472
+Client 2: Train loss: 6.6013
+Client 3: Train loss: 6.4256
+Client 4: Train loss: 6.6597
+Client 5: Train loss: 6.5158
+Client 6: Train loss: 6.5543
+Client 7: Train loss: 6.4354
+Client 8: Train loss: 6.5846
+Client 9: Train loss: 6.5711
+Client 10: Train loss: 6.5311
+Client 11: Train loss: 6.7057
+Client 12: Train loss: 6.4032
+Client 13: Train loss: 6.6549
+Client 14: Train loss: 6.6008
+Client 15: Train loss: 6.5737
+Client 16: Train loss: 6.4564
+Client 17: Train loss: 6.5456
+Client 18: Train loss: 6.6124
+Client 19: Train loss: 6.6001
+Averaged Train Loss: 6.5605
+Averaged Test Accuracy: 0.3458
+Averaged Test AUC: 0.9768
+Std Test Accuracy: 0.0500
+Std Test AUC: 0.0067
+-------------------------------------------------- Round time: 33.81s
+Selected Clients in Round 57: 20
+
+-------------Round 57-------------
+Client 0: Acc: 0.3667, AUC: 0.9734
+Client 1: Acc: 0.2833, AUC: 0.9801
+Client 2: Acc: 0.2833, AUC: 0.9771
+Client 3: Acc: 0.3000, AUC: 0.9814
+Client 4: Acc: 0.3833, AUC: 0.9744
+Client 5: Acc: 0.4000, AUC: 0.9813
+Client 6: Acc: 0.3000, AUC: 0.9799
+Client 7: Acc: 0.2833, AUC: 0.9513
+Client 8: Acc: 0.4167, AUC: 0.9806
+Client 9: Acc: 0.3500, AUC: 0.9792
+Client 10: Acc: 0.4500, AUC: 0.9813
+Client 11: Acc: 0.3833, AUC: 0.9804
+Client 12: Acc: 0.3333, AUC: 0.9685
+Client 13: Acc: 0.4000, AUC: 0.9797
+Client 14: Acc: 0.3833, AUC: 0.9795
+Client 15: Acc: 0.4000, AUC: 0.9829
+Client 16: Acc: 0.2833, AUC: 0.9795
+Client 17: Acc: 0.3167, AUC: 0.9783
+Client 18: Acc: 0.3000, AUC: 0.9729
+Client 19: Acc: 0.2833, AUC: 0.9707
+Client 0: Train loss: 6.4218
+Client 1: Train loss: 6.7448
+Client 2: Train loss: 6.5911
+Client 3: Train loss: 6.4419
+Client 4: Train loss: 6.6858
+Client 5: Train loss: 6.5102
+Client 6: Train loss: 6.5656
+Client 7: Train loss: 6.4484
+Client 8: Train loss: 6.5622
+Client 9: Train loss: 6.5373
+Client 10: Train loss: 6.5348
+Client 11: Train loss: 6.6999
+Client 12: Train loss: 6.3772
+Client 13: Train loss: 6.6607
+Client 14: Train loss: 6.6152
+Client 15: Train loss: 6.5597
+Client 16: Train loss: 6.4763
+Client 17: Train loss: 6.5718
+Client 18: Train loss: 6.5783
+Client 19: Train loss: 6.5952
+Averaged Train Loss: 6.5591
+Averaged Test Accuracy: 0.3450
+Averaged Test AUC: 0.9766
+Std Test Accuracy: 0.0530
+Std Test AUC: 0.0070
+-------------------------------------------------- Round time: 35.96s
+Selected Clients in Round 58: 20
+
+-------------Round 58-------------
+Client 0: Acc: 0.3500, AUC: 0.9718
+Client 1: Acc: 0.2333, AUC: 0.9788
+Client 2: Acc: 0.3000, AUC: 0.9774
+Client 3: Acc: 0.3333, AUC: 0.9807
+Client 4: Acc: 0.3667, AUC: 0.9778
+Client 5: Acc: 0.4000, AUC: 0.9804
+Client 6: Acc: 0.3000, AUC: 0.9810
+Client 7: Acc: 0.3000, AUC: 0.9520
+Client 8: Acc: 0.3500, AUC: 0.9800
+Client 9: Acc: 0.3333, AUC: 0.9794
+Client 10: Acc: 0.4167, AUC: 0.9826
+Client 11: Acc: 0.4000, AUC: 0.9812
+Client 12: Acc: 0.3333, AUC: 0.9677
+Client 13: Acc: 0.4500, AUC: 0.9797
+Client 14: Acc: 0.3667, AUC: 0.9792
+Client 15: Acc: 0.4167, AUC: 0.9839
+Client 16: Acc: 0.3333, AUC: 0.9807
+Client 17: Acc: 0.3667, AUC: 0.9797
+Client 18: Acc: 0.2500, AUC: 0.9750
+Client 19: Acc: 0.3333, AUC: 0.9716
+Client 0: Train loss: 6.3876
+Client 1: Train loss: 6.7174
+Client 2: Train loss: 6.5719
+Client 3: Train loss: 6.4202
+Client 4: Train loss: 6.6217
+Client 5: Train loss: 6.5086
+Client 6: Train loss: 6.5117
+Client 7: Train loss: 6.4122
+Client 8: Train loss: 6.5727
+Client 9: Train loss: 6.5426
+Client 10: Train loss: 6.4714
+Client 11: Train loss: 6.6428
+Client 12: Train loss: 6.3861
+Client 13: Train loss: 6.6492
+Client 14: Train loss: 6.5851
+Client 15: Train loss: 6.5322
+Client 16: Train loss: 6.4342
+Client 17: Train loss: 6.5468
+Client 18: Train loss: 6.5436
+Client 19: Train loss: 6.5777
+Averaged Train Loss: 6.5320
+Averaged Test Accuracy: 0.3467
+Averaged Test AUC: 0.9770
+Std Test Accuracy: 0.0534
+Std Test AUC: 0.0069
+-------------------------------------------------- Round time: 35.90s
+Selected Clients in Round 59: 20
+
+-------------Round 59-------------
+Client 0: Acc: 0.3000, AUC: 0.9726
+Client 1: Acc: 0.2500, AUC: 0.9794
+Client 2: Acc: 0.3333, AUC: 0.9770
+Client 3: Acc: 0.3000, AUC: 0.9798
+Client 4: Acc: 0.3667, AUC: 0.9763
+Client 5: Acc: 0.3667, AUC: 0.9808
+Client 6: Acc: 0.2833, AUC: 0.9808
+Client 7: Acc: 0.3333, AUC: 0.9520
+Client 8: Acc: 0.3833, AUC: 0.9801
+Client 9: Acc: 0.3500, AUC: 0.9794
+Client 10: Acc: 0.4167, AUC: 0.9826
+Client 11: Acc: 0.3833, AUC: 0.9800
+Client 12: Acc: 0.4000, AUC: 0.9685
+Client 13: Acc: 0.4333, AUC: 0.9793
+Client 14: Acc: 0.3833, AUC: 0.9789
+Client 15: Acc: 0.4333, AUC: 0.9845
+Client 16: Acc: 0.3333, AUC: 0.9812
+Client 17: Acc: 0.3000, AUC: 0.9803
+Client 18: Acc: 0.2667, AUC: 0.9740
+Client 19: Acc: 0.3333, AUC: 0.9720
+Client 0: Train loss: 6.4030
+Client 1: Train loss: 6.6985
+Client 2: Train loss: 6.6005
+Client 3: Train loss: 6.4242
+Client 4: Train loss: 6.6284
+Client 5: Train loss: 6.4713
+Client 6: Train loss: 6.5308
+Client 7: Train loss: 6.3965
+Client 8: Train loss: 6.5380
+Client 9: Train loss: 6.5211
+Client 10: Train loss: 6.4587
+Client 11: Train loss: 6.6284
+Client 12: Train loss: 6.3617
+Client 13: Train loss: 6.6522
+Client 14: Train loss: 6.5758
+Client 15: Train loss: 6.5148
+Client 16: Train loss: 6.4380
+Client 17: Train loss: 6.5184
+Client 18: Train loss: 6.5526
+Client 19: Train loss: 6.5915
+Averaged Train Loss: 6.5256
+Averaged Test Accuracy: 0.3475
+Averaged Test AUC: 0.9770
+Std Test Accuracy: 0.0522
+Std Test AUC: 0.0069
+-------------------------------------------------- Round time: 36.13s
+Selected Clients in Round 60: 20
+
+-------------Round 60-------------
+Client 0: Acc: 0.3333, AUC: 0.9740
+Client 1: Acc: 0.2833, AUC: 0.9804
+Client 2: Acc: 0.3000, AUC: 0.9774
+Client 3: Acc: 0.2667, AUC: 0.9796
+Client 4: Acc: 0.3667, AUC: 0.9777
+Client 5: Acc: 0.3500, AUC: 0.9796
+Client 6: Acc: 0.3833, AUC: 0.9812
+Client 7: Acc: 0.3000, AUC: 0.9527
+Client 8: Acc: 0.3667, AUC: 0.9799
+Client 9: Acc: 0.3333, AUC: 0.9794
+Client 10: Acc: 0.4667, AUC: 0.9835
+Client 11: Acc: 0.4333, AUC: 0.9801
+Client 12: Acc: 0.4000, AUC: 0.9690
+Client 13: Acc: 0.3833, AUC: 0.9794
+Client 14: Acc: 0.4000, AUC: 0.9801
+Client 15: Acc: 0.4333, AUC: 0.9839
+Client 16: Acc: 0.3167, AUC: 0.9794
+Client 17: Acc: 0.3667, AUC: 0.9809
+Client 18: Acc: 0.2833, AUC: 0.9740
+Client 19: Acc: 0.3500, AUC: 0.9723
+Client 0: Train loss: 6.3646
+Client 1: Train loss: 6.7120
+Client 2: Train loss: 6.5767
+Client 3: Train loss: 6.4287
+Client 4: Train loss: 6.6078
+Client 5: Train loss: 6.4748
+Client 6: Train loss: 6.5343
+Client 7: Train loss: 6.3705
+Client 8: Train loss: 6.5264
+Client 9: Train loss: 6.5055
+Client 10: Train loss: 6.4994
+Client 11: Train loss: 6.6334
+Client 12: Train loss: 6.3209
+Client 13: Train loss: 6.5873
+Client 14: Train loss: 6.5800
+Client 15: Train loss: 6.5571
+Client 16: Train loss: 6.4445
+Client 17: Train loss: 6.5162
+Client 18: Train loss: 6.5338
+Client 19: Train loss: 6.5295
+Averaged Train Loss: 6.5152
+Averaged Test Accuracy: 0.3558
+Averaged Test AUC: 0.9772
+Std Test Accuracy: 0.0536
+Std Test AUC: 0.0067
+-------------------------------------------------- Round time: 38.30s
+Selected Clients in Round 61: 20
+
+-------------Round 61-------------
+Client 0: Acc: 0.3833, AUC: 0.9749
+Client 1: Acc: 0.3000, AUC: 0.9802
+Client 2: Acc: 0.2667, AUC: 0.9775
+Client 3: Acc: 0.3333, AUC: 0.9796
+Client 4: Acc: 0.3833, AUC: 0.9764
+Client 5: Acc: 0.3667, AUC: 0.9803
+Client 6: Acc: 0.3333, AUC: 0.9795
+Client 7: Acc: 0.3833, AUC: 0.9521
+Client 8: Acc: 0.3667, AUC: 0.9803
+Client 9: Acc: 0.3000, AUC: 0.9794
+Client 10: Acc: 0.4333, AUC: 0.9828
+Client 11: Acc: 0.3833, AUC: 0.9798
+Client 12: Acc: 0.3833, AUC: 0.9683
+Client 13: Acc: 0.3833, AUC: 0.9779
+Client 14: Acc: 0.4500, AUC: 0.9797
+Client 15: Acc: 0.5000, AUC: 0.9844
+Client 16: Acc: 0.3333, AUC: 0.9786
+Client 17: Acc: 0.3500, AUC: 0.9807
+Client 18: Acc: 0.2833, AUC: 0.9730
+Client 19: Acc: 0.3000, AUC: 0.9705
+Client 0: Train loss: 6.3391
+Client 1: Train loss: 6.6993
+Client 2: Train loss: 6.5542
+Client 3: Train loss: 6.3967
+Client 4: Train loss: 6.6228
+Client 5: Train loss: 6.4635
+Client 6: Train loss: 6.5147
+Client 7: Train loss: 6.4029
+Client 8: Train loss: 6.5322
+Client 9: Train loss: 6.4998
+Client 10: Train loss: 6.5008
+Client 11: Train loss: 6.6364
+Client 12: Train loss: 6.3484
+Client 13: Train loss: 6.6763
+Client 14: Train loss: 6.5676
+Client 15: Train loss: 6.4919
+Client 16: Train loss: 6.4517
+Client 17: Train loss: 6.5092
+Client 18: Train loss: 6.5346
+Client 19: Train loss: 6.5467
+Averaged Train Loss: 6.5146
+Averaged Test Accuracy: 0.3608
+Averaged Test AUC: 0.9768
+Std Test Accuracy: 0.0566
+Std Test AUC: 0.0068
+-------------------------------------------------- Round time: 38.53s
+Selected Clients in Round 62: 20
+
+-------------Round 62-------------
+Client 0: Acc: 0.3333, AUC: 0.9762
+Client 1: Acc: 0.2833, AUC: 0.9793
+Client 2: Acc: 0.2833, AUC: 0.9765
+Client 3: Acc: 0.3500, AUC: 0.9817
+Client 4: Acc: 0.4000, AUC: 0.9773
+Client 5: Acc: 0.3167, AUC: 0.9799
+Client 6: Acc: 0.3167, AUC: 0.9793
+Client 7: Acc: 0.3833, AUC: 0.9533
+Client 8: Acc: 0.3333, AUC: 0.9801
+Client 9: Acc: 0.3167, AUC: 0.9803
+Client 10: Acc: 0.4000, AUC: 0.9820
+Client 11: Acc: 0.4000, AUC: 0.9795
+Client 12: Acc: 0.3500, AUC: 0.9693
+Client 13: Acc: 0.4333, AUC: 0.9796
+Client 14: Acc: 0.4833, AUC: 0.9796
+Client 15: Acc: 0.4667, AUC: 0.9848
+Client 16: Acc: 0.3167, AUC: 0.9815
+Client 17: Acc: 0.3667, AUC: 0.9812
+Client 18: Acc: 0.2667, AUC: 0.9727
+Client 19: Acc: 0.2667, AUC: 0.9709
+Client 0: Train loss: 6.3525
+Client 1: Train loss: 6.6898
+Client 2: Train loss: 6.5839
+Client 3: Train loss: 6.4058
+Client 4: Train loss: 6.5681
+Client 5: Train loss: 6.4731
+Client 6: Train loss: 6.5329
+Client 7: Train loss: 6.3571
+Client 8: Train loss: 6.5086
+Client 9: Train loss: 6.4764
+Client 10: Train loss: 6.4767
+Client 11: Train loss: 6.6041
+Client 12: Train loss: 6.2763
+Client 13: Train loss: 6.5763
+Client 14: Train loss: 6.5594
+Client 15: Train loss: 6.4992
+Client 16: Train loss: 6.3982
+Client 17: Train loss: 6.4604
+Client 18: Train loss: 6.5283
+Client 19: Train loss: 6.5272
+Averaged Train Loss: 6.4929
+Averaged Test Accuracy: 0.3533
+Averaged Test AUC: 0.9772
+Std Test Accuracy: 0.0611
+Std Test AUC: 0.0066
+-------------------------------------------------- Round time: 47.23s
+Selected Clients in Round 63: 20
+
+-------------Round 63-------------
+Client 0: Acc: 0.3667, AUC: 0.9758
+Client 1: Acc: 0.3000, AUC: 0.9802
+Client 2: Acc: 0.3000, AUC: 0.9771
+Client 3: Acc: 0.3167, AUC: 0.9809
+Client 4: Acc: 0.4000, AUC: 0.9783
+Client 5: Acc: 0.4167, AUC: 0.9820
+Client 6: Acc: 0.3500, AUC: 0.9816
+Client 7: Acc: 0.3167, AUC: 0.9518
+Client 8: Acc: 0.3500, AUC: 0.9810
+Client 9: Acc: 0.3500, AUC: 0.9797
+Client 10: Acc: 0.4167, AUC: 0.9828
+Client 11: Acc: 0.4167, AUC: 0.9796
+Client 12: Acc: 0.3667, AUC: 0.9689
+Client 13: Acc: 0.3667, AUC: 0.9783
+Client 14: Acc: 0.4500, AUC: 0.9806
+Client 15: Acc: 0.5000, AUC: 0.9846
+Client 16: Acc: 0.3000, AUC: 0.9798
+Client 17: Acc: 0.3667, AUC: 0.9815
+Client 18: Acc: 0.3167, AUC: 0.9731
+Client 19: Acc: 0.2833, AUC: 0.9707
+Client 0: Train loss: 6.3048
+Client 1: Train loss: 6.6821
+Client 2: Train loss: 6.5353
+Client 3: Train loss: 6.4178
+Client 4: Train loss: 6.5714
+Client 5: Train loss: 6.4527
+Client 6: Train loss: 6.5120
+Client 7: Train loss: 6.3284
+Client 8: Train loss: 6.4586
+Client 9: Train loss: 6.4717
+Client 10: Train loss: 6.4539
+Client 11: Train loss: 6.5951
+Client 12: Train loss: 6.2667
+Client 13: Train loss: 6.5558
+Client 14: Train loss: 6.5393
+Client 15: Train loss: 6.4970
+Client 16: Train loss: 6.3980
+Client 17: Train loss: 6.4937
+Client 18: Train loss: 6.5139
+Client 19: Train loss: 6.5094
+Averaged Train Loss: 6.4780
+Averaged Test Accuracy: 0.3625
+Averaged Test AUC: 0.9774
+Std Test Accuracy: 0.0555
+Std Test AUC: 0.0070
+-------------------------------------------------- Round time: 35.76s
+Selected Clients in Round 64: 20
+
+-------------Round 64-------------
+Client 0: Acc: 0.3000, AUC: 0.9758
+Client 1: Acc: 0.2833, AUC: 0.9798
+Client 2: Acc: 0.3167, AUC: 0.9775
+Client 3: Acc: 0.3500, AUC: 0.9809
+Client 4: Acc: 0.4167, AUC: 0.9791
+Client 5: Acc: 0.3833, AUC: 0.9810
+Client 6: Acc: 0.3000, AUC: 0.9813
+Client 7: Acc: 0.3000, AUC: 0.9527
+Client 8: Acc: 0.3000, AUC: 0.9817
+Client 9: Acc: 0.3000, AUC: 0.9800
+Client 10: Acc: 0.4333, AUC: 0.9825
+Client 11: Acc: 0.4000, AUC: 0.9800
+Client 12: Acc: 0.3667, AUC: 0.9695
+Client 13: Acc: 0.4333, AUC: 0.9789
+Client 14: Acc: 0.4333, AUC: 0.9802
+Client 15: Acc: 0.4667, AUC: 0.9842
+Client 16: Acc: 0.3333, AUC: 0.9811
+Client 17: Acc: 0.4000, AUC: 0.9815
+Client 18: Acc: 0.3000, AUC: 0.9747
+Client 19: Acc: 0.3167, AUC: 0.9720
+Client 0: Train loss: 6.2994
+Client 1: Train loss: 6.6594
+Client 2: Train loss: 6.5115
+Client 3: Train loss: 6.3584
+Client 4: Train loss: 6.5585
+Client 5: Train loss: 6.4153
+Client 6: Train loss: 6.4846
+Client 7: Train loss: 6.2928
+Client 8: Train loss: 6.4429
+Client 9: Train loss: 6.4527
+Client 10: Train loss: 6.4198
+Client 11: Train loss: 6.5645
+Client 12: Train loss: 6.2423
+Client 13: Train loss: 6.5483
+Client 14: Train loss: 6.5320
+Client 15: Train loss: 6.4474
+Client 16: Train loss: 6.3671
+Client 17: Train loss: 6.4548
+Client 18: Train loss: 6.5022
+Client 19: Train loss: 6.4776
+Averaged Train Loss: 6.4517
+Averaged Test Accuracy: 0.3567
+Averaged Test AUC: 0.9777
+Std Test Accuracy: 0.0576
+Std Test AUC: 0.0067
+-------------------------------------------------- Round time: 43.19s
+Selected Clients in Round 65: 20
+
+-------------Round 65-------------
+Client 0: Acc: 0.3667, AUC: 0.9764
+Client 1: Acc: 0.2500, AUC: 0.9792
+Client 2: Acc: 0.3000, AUC: 0.9774
+Client 3: Acc: 0.3333, AUC: 0.9810
+Client 4: Acc: 0.4333, AUC: 0.9785
+Client 5: Acc: 0.4000, AUC: 0.9811
+Client 6: Acc: 0.3667, AUC: 0.9800
+Client 7: Acc: 0.3333, AUC: 0.9521
+Client 8: Acc: 0.3167, AUC: 0.9820
+Client 9: Acc: 0.3000, AUC: 0.9786
+Client 10: Acc: 0.4333, AUC: 0.9825
+Client 11: Acc: 0.4000, AUC: 0.9805
+Client 12: Acc: 0.3833, AUC: 0.9689
+Client 13: Acc: 0.3500, AUC: 0.9784
+Client 14: Acc: 0.4500, AUC: 0.9806
+Client 15: Acc: 0.4667, AUC: 0.9845
+Client 16: Acc: 0.3167, AUC: 0.9802
+Client 17: Acc: 0.4000, AUC: 0.9815
+Client 18: Acc: 0.3000, AUC: 0.9738
+Client 19: Acc: 0.3000, AUC: 0.9720
+Client 0: Train loss: 6.3152
+Client 1: Train loss: 6.6642
+Client 2: Train loss: 6.5059
+Client 3: Train loss: 6.3495
+Client 4: Train loss: 6.5502
+Client 5: Train loss: 6.4234
+Client 6: Train loss: 6.4991
+Client 7: Train loss: 6.3147
+Client 8: Train loss: 6.4115
+Client 9: Train loss: 6.4452
+Client 10: Train loss: 6.4202
+Client 11: Train loss: 6.5840
+Client 12: Train loss: 6.2451
+Client 13: Train loss: 6.5964
+Client 14: Train loss: 6.5272
+Client 15: Train loss: 6.4299
+Client 16: Train loss: 6.3688
+Client 17: Train loss: 6.4351
+Client 18: Train loss: 6.4804
+Client 19: Train loss: 6.4734
+Averaged Train Loss: 6.4521
+Averaged Test Accuracy: 0.3600
+Averaged Test AUC: 0.9775
+Std Test Accuracy: 0.0581
+Std Test AUC: 0.0068
+-------------------------------------------------- Round time: 40.94s
+Selected Clients in Round 66: 20
+
+-------------Round 66-------------
+Client 0: Acc: 0.3333, AUC: 0.9771
+Client 1: Acc: 0.2833, AUC: 0.9804
+Client 2: Acc: 0.2833, AUC: 0.9781
+Client 3: Acc: 0.3167, AUC: 0.9803
+Client 4: Acc: 0.4000, AUC: 0.9794
+Client 5: Acc: 0.3667, AUC: 0.9823
+Client 6: Acc: 0.3333, AUC: 0.9803
+Client 7: Acc: 0.2833, AUC: 0.9517
+Client 8: Acc: 0.3667, AUC: 0.9817
+Client 9: Acc: 0.4167, AUC: 0.9810
+Client 10: Acc: 0.4167, AUC: 0.9824
+Client 11: Acc: 0.4000, AUC: 0.9805
+Client 12: Acc: 0.3500, AUC: 0.9688
+Client 13: Acc: 0.4500, AUC: 0.9800
+Client 14: Acc: 0.4500, AUC: 0.9804
+Client 15: Acc: 0.4167, AUC: 0.9838
+Client 16: Acc: 0.3000, AUC: 0.9812
+Client 17: Acc: 0.3667, AUC: 0.9812
+Client 18: Acc: 0.3167, AUC: 0.9738
+Client 19: Acc: 0.3667, AUC: 0.9725
+Client 0: Train loss: 6.3087
+Client 1: Train loss: 6.6236
+Client 2: Train loss: 6.4736
+Client 3: Train loss: 6.3367
+Client 4: Train loss: 6.4901
+Client 5: Train loss: 6.3746
+Client 6: Train loss: 6.4780
+Client 7: Train loss: 6.2650
+Client 8: Train loss: 6.3853
+Client 9: Train loss: 6.4472
+Client 10: Train loss: 6.4018
+Client 11: Train loss: 6.5616
+Client 12: Train loss: 6.2503
+Client 13: Train loss: 6.5231
+Client 14: Train loss: 6.5294
+Client 15: Train loss: 6.4131
+Client 16: Train loss: 6.3265
+Client 17: Train loss: 6.4086
+Client 18: Train loss: 6.4614
+Client 19: Train loss: 6.4703
+Averaged Train Loss: 6.4267
+Averaged Test Accuracy: 0.3608
+Averaged Test AUC: 0.9779
+Std Test Accuracy: 0.0528
+Std Test AUC: 0.0070
+-------------------------------------------------- Round time: 39.99s
+Selected Clients in Round 67: 20
+
+-------------Round 67-------------
+Client 0: Acc: 0.3667, AUC: 0.9770
+Client 1: Acc: 0.2333, AUC: 0.9786
+Client 2: Acc: 0.2833, AUC: 0.9782
+Client 3: Acc: 0.3500, AUC: 0.9801
+Client 4: Acc: 0.3833, AUC: 0.9783
+Client 5: Acc: 0.3667, AUC: 0.9827
+Client 6: Acc: 0.3167, AUC: 0.9802
+Client 7: Acc: 0.2833, AUC: 0.9522
+Client 8: Acc: 0.3500, AUC: 0.9814
+Client 9: Acc: 0.3333, AUC: 0.9795
+Client 10: Acc: 0.4500, AUC: 0.9833
+Client 11: Acc: 0.3667, AUC: 0.9802
+Client 12: Acc: 0.3167, AUC: 0.9683
+Client 13: Acc: 0.4833, AUC: 0.9805
+Client 14: Acc: 0.4167, AUC: 0.9806
+Client 15: Acc: 0.4000, AUC: 0.9843
+Client 16: Acc: 0.2833, AUC: 0.9816
+Client 17: Acc: 0.3667, AUC: 0.9802
+Client 18: Acc: 0.3167, AUC: 0.9735
+Client 19: Acc: 0.3333, AUC: 0.9726
+Client 0: Train loss: 6.2731
+Client 1: Train loss: 6.5930
+Client 2: Train loss: 6.4592
+Client 3: Train loss: 6.3287
+Client 4: Train loss: 6.5047
+Client 5: Train loss: 6.4139
+Client 6: Train loss: 6.4743
+Client 7: Train loss: 6.2731
+Client 8: Train loss: 6.3772
+Client 9: Train loss: 6.3986
+Client 10: Train loss: 6.4122
+Client 11: Train loss: 6.5688
+Client 12: Train loss: 6.2276
+Client 13: Train loss: 6.4853
+Client 14: Train loss: 6.4907
+Client 15: Train loss: 6.4083
+Client 16: Train loss: 6.3184
+Client 17: Train loss: 6.4198
+Client 18: Train loss: 6.4531
+Client 19: Train loss: 6.4781
+Averaged Train Loss: 6.4182
+Averaged Test Accuracy: 0.3500
+Averaged Test AUC: 0.9777
+Std Test Accuracy: 0.0582
+Std Test AUC: 0.0069
+-------------------------------------------------- Round time: 50.82s
+Selected Clients in Round 68: 20
+
+-------------Round 68-------------
+Client 0: Acc: 0.3333, AUC: 0.9772
+Client 1: Acc: 0.2000, AUC: 0.9780
+Client 2: Acc: 0.3167, AUC: 0.9785
+Client 3: Acc: 0.2833, AUC: 0.9799
+Client 4: Acc: 0.4333, AUC: 0.9787
+Client 5: Acc: 0.3500, AUC: 0.9815
+Client 6: Acc: 0.3167, AUC: 0.9809
+Client 7: Acc: 0.3167, AUC: 0.9526
+Client 8: Acc: 0.3833, AUC: 0.9813
+Client 9: Acc: 0.3167, AUC: 0.9796
+Client 10: Acc: 0.4667, AUC: 0.9828
+Client 11: Acc: 0.3000, AUC: 0.9797
+Client 12: Acc: 0.3833, AUC: 0.9693
+Client 13: Acc: 0.4167, AUC: 0.9800
+Client 14: Acc: 0.4500, AUC: 0.9803
+Client 15: Acc: 0.4833, AUC: 0.9848
+Client 16: Acc: 0.3167, AUC: 0.9830
+Client 17: Acc: 0.3833, AUC: 0.9820
+Client 18: Acc: 0.3000, AUC: 0.9719
+Client 19: Acc: 0.3500, AUC: 0.9732
+Client 0: Train loss: 6.2699
+Client 1: Train loss: 6.5941
+Client 2: Train loss: 6.4425
+Client 3: Train loss: 6.3233
+Client 4: Train loss: 6.5042
+Client 5: Train loss: 6.3739
+Client 6: Train loss: 6.4484
+Client 7: Train loss: 6.2639
+Client 8: Train loss: 6.4004
+Client 9: Train loss: 6.4044
+Client 10: Train loss: 6.4664
+Client 11: Train loss: 6.5552
+Client 12: Train loss: 6.2109
+Client 13: Train loss: 6.4876
+Client 14: Train loss: 6.4855
+Client 15: Train loss: 6.4095
+Client 16: Train loss: 6.3083
+Client 17: Train loss: 6.3819
+Client 18: Train loss: 6.4755
+Client 19: Train loss: 6.4574
+Averaged Train Loss: 6.4134
+Averaged Test Accuracy: 0.3550
+Averaged Test AUC: 0.9778
+Std Test Accuracy: 0.0683
+Std Test AUC: 0.0069
+-------------------------------------------------- Round time: 41.56s
+Selected Clients in Round 69: 20
+
+-------------Round 69-------------
+Client 0: Acc: 0.3667, AUC: 0.9779
+Client 1: Acc: 0.2667, AUC: 0.9791
+Client 2: Acc: 0.3667, AUC: 0.9788
+Client 3: Acc: 0.3000, AUC: 0.9805
+Client 4: Acc: 0.4167, AUC: 0.9797
+Client 5: Acc: 0.3333, AUC: 0.9806
+Client 6: Acc: 0.3833, AUC: 0.9819
+Client 7: Acc: 0.3167, AUC: 0.9523
+Client 8: Acc: 0.3667, AUC: 0.9808
+Client 9: Acc: 0.2833, AUC: 0.9806
+Client 10: Acc: 0.4333, AUC: 0.9819
+Client 11: Acc: 0.3500, AUC: 0.9792
+Client 12: Acc: 0.3667, AUC: 0.9696
+Client 13: Acc: 0.4833, AUC: 0.9803
+Client 14: Acc: 0.4500, AUC: 0.9807
+Client 15: Acc: 0.4667, AUC: 0.9847
+Client 16: Acc: 0.3333, AUC: 0.9819
+Client 17: Acc: 0.4000, AUC: 0.9822
+Client 18: Acc: 0.2833, AUC: 0.9738
+Client 19: Acc: 0.3000, AUC: 0.9725
+Client 0: Train loss: 6.2345
+Client 1: Train loss: 6.5996
+Client 2: Train loss: 6.4545
+Client 3: Train loss: 6.3384
+Client 4: Train loss: 6.4907
+Client 5: Train loss: 6.4118
+Client 6: Train loss: 6.4055
+Client 7: Train loss: 6.2183
+Client 8: Train loss: 6.3500
+Client 9: Train loss: 6.4207
+Client 10: Train loss: 6.4546
+Client 11: Train loss: 6.5569
+Client 12: Train loss: 6.1584
+Client 13: Train loss: 6.4458
+Client 14: Train loss: 6.4848
+Client 15: Train loss: 6.3580
+Client 16: Train loss: 6.2938
+Client 17: Train loss: 6.3800
+Client 18: Train loss: 6.4045
+Client 19: Train loss: 6.4306
+Averaged Train Loss: 6.3948
+Averaged Test Accuracy: 0.3633
+Averaged Test AUC: 0.9779
+Std Test Accuracy: 0.0618
+Std Test AUC: 0.0068
+-------------------------------------------------- Round time: 44.11s
+Selected Clients in Round 70: 20
+
+-------------Round 70-------------
+Client 0: Acc: 0.4000, AUC: 0.9773
+Client 1: Acc: 0.2333, AUC: 0.9790
+Client 2: Acc: 0.3667, AUC: 0.9787
+Client 3: Acc: 0.2833, AUC: 0.9805
+Client 4: Acc: 0.3833, AUC: 0.9798
+Client 5: Acc: 0.4000, AUC: 0.9819
+Client 6: Acc: 0.3000, AUC: 0.9816
+Client 7: Acc: 0.3000, AUC: 0.9518
+Client 8: Acc: 0.3000, AUC: 0.9809
+Client 9: Acc: 0.3333, AUC: 0.9803
+Client 10: Acc: 0.3667, AUC: 0.9820
+Client 11: Acc: 0.4000, AUC: 0.9806
+Client 12: Acc: 0.3333, AUC: 0.9694
+Client 13: Acc: 0.4333, AUC: 0.9804
+Client 14: Acc: 0.3500, AUC: 0.9806
+Client 15: Acc: 0.4167, AUC: 0.9845
+Client 16: Acc: 0.3333, AUC: 0.9814
+Client 17: Acc: 0.3500, AUC: 0.9810
+Client 18: Acc: 0.3000, AUC: 0.9751
+Client 19: Acc: 0.3333, AUC: 0.9736
+Client 0: Train loss: 6.2478
+Client 1: Train loss: 6.5770
+Client 2: Train loss: 6.4333
+Client 3: Train loss: 6.3029
+Client 4: Train loss: 6.4645
+Client 5: Train loss: 6.3479
+Client 6: Train loss: 6.3988
+Client 7: Train loss: 6.2103
+Client 8: Train loss: 6.3522
+Client 9: Train loss: 6.3603
+Client 10: Train loss: 6.4110
+Client 11: Train loss: 6.4856
+Client 12: Train loss: 6.1489
+Client 13: Train loss: 6.4494
+Client 14: Train loss: 6.5073
+Client 15: Train loss: 6.3545
+Client 16: Train loss: 6.2716
+Client 17: Train loss: 6.3769
+Client 18: Train loss: 6.3989
+Client 19: Train loss: 6.3928
+Averaged Train Loss: 6.3747
+Averaged Test Accuracy: 0.3458
+Averaged Test AUC: 0.9780
+Std Test Accuracy: 0.0497
+Std Test AUC: 0.0069
+-------------------------------------------------- Round time: 42.90s
+Selected Clients in Round 71: 20
+
+-------------Round 71-------------
+Client 0: Acc: 0.3333, AUC: 0.9771
+Client 1: Acc: 0.2500, AUC: 0.9786
+Client 2: Acc: 0.3167, AUC: 0.9784
+Client 3: Acc: 0.2667, AUC: 0.9796
+Client 4: Acc: 0.4167, AUC: 0.9803
+Client 5: Acc: 0.3333, AUC: 0.9808
+Client 6: Acc: 0.3167, AUC: 0.9816
+Client 7: Acc: 0.3167, AUC: 0.9527
+Client 8: Acc: 0.3500, AUC: 0.9815
+Client 9: Acc: 0.2833, AUC: 0.9794
+Client 10: Acc: 0.4500, AUC: 0.9819
+Client 11: Acc: 0.4000, AUC: 0.9799
+Client 12: Acc: 0.3667, AUC: 0.9697
+Client 13: Acc: 0.4333, AUC: 0.9801
+Client 14: Acc: 0.4167, AUC: 0.9813
+Client 15: Acc: 0.4500, AUC: 0.9846
+Client 16: Acc: 0.3333, AUC: 0.9800
+Client 17: Acc: 0.4000, AUC: 0.9830
+Client 18: Acc: 0.2833, AUC: 0.9754
+Client 19: Acc: 0.3333, AUC: 0.9744
+Client 0: Train loss: 6.2363
+Client 1: Train loss: 6.5537
+Client 2: Train loss: 6.4353
+Client 3: Train loss: 6.3043
+Client 4: Train loss: 6.4626
+Client 5: Train loss: 6.3518
+Client 6: Train loss: 6.4017
+Client 7: Train loss: 6.1740
+Client 8: Train loss: 6.3401
+Client 9: Train loss: 6.3498
+Client 10: Train loss: 6.4024
+Client 11: Train loss: 6.4641
+Client 12: Train loss: 6.1087
+Client 13: Train loss: 6.4595
+Client 14: Train loss: 6.4568
+Client 15: Train loss: 6.3575
+Client 16: Train loss: 6.3048
+Client 17: Train loss: 6.3578
+Client 18: Train loss: 6.3648
+Client 19: Train loss: 6.3693
+Averaged Train Loss: 6.3628
+Averaged Test Accuracy: 0.3525
+Averaged Test AUC: 0.9780
+Std Test Accuracy: 0.0597
+Std Test AUC: 0.0066
+-------------------------------------------------- Round time: 36.70s
